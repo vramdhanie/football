@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-import { TEAMS } from "@/config/teams";
-import type { ApiMatch, MatchesFile } from "./types";
+import { LEAGUE_CODES, TEAMS, type LeagueCode } from "@/config/teams";
+import type { ApiMatch, MatchesFile, StandingsHistoryFile } from "./types";
 
 /**
  * All app data is pre-fetched into public/data/*.json by scripts/fetch-data.mjs
@@ -65,6 +65,37 @@ export function useAllMatches(): Loadable<ApiMatch[]> {
         (a, b) => a.utcDate.localeCompare(b.utcDate),
       );
       setState({ data: files.every((f) => f === null) ? null : merged, loading: false });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  return state;
+}
+
+/** Standings-history files for every domestic league, keyed by code.
+ * A league missing from the map has no history file (yet). */
+export function useStandingsHistories(): Loadable<
+  Partial<Record<LeagueCode, StandingsHistoryFile>>
+> {
+  const [state, setState] = useState<
+    Loadable<Partial<Record<LeagueCode, StandingsHistoryFile>>>
+  >({ data: null, loading: true });
+
+  useEffect(() => {
+    let cancelled = false;
+    Promise.all(
+      LEAGUE_CODES.map((code) =>
+        loadJson<StandingsHistoryFile>(`/data/standings-history-${code}.json`),
+      ),
+    ).then((files) => {
+      if (cancelled) return;
+      const byCode: Partial<Record<LeagueCode, StandingsHistoryFile>> = {};
+      files.forEach((file, i) => {
+        if (file && file.snapshots?.length > 0) byCode[LEAGUE_CODES[i]] = file;
+      });
+      setState({ data: byCode, loading: false });
     });
     return () => {
       cancelled = true;

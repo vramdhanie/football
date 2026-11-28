@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/c111.png"
  },
- "fetchedAt": "2026-11-28T19:01:23.562Z",
+ "fetchedAt": "2026-11-28T20:24:36.217Z",
  "matches": [
   {
    "area": {
@@ -889,11 +889,11 @@
    },
    "id": 558518,
    "utcDate": "2026-11-28T19:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-28T00:20:30Z",
+   "lastUpdated": "2026-11-28T20:24:11Z",
    "homeTeam": {
     "id": 108,
     "name": "FC Internazionale Milano",
@@ -909,11 +909,11 @@
     "crest": "https://crests.football-data.org/107.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     },
     "halfTime": {
      "home": null,

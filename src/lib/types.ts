@@ -76,6 +76,20 @@ export interface StandingsFile {
   standings: ApiStandingGroup[];
 }
 
+/** One computed table snapshot ("standings after matchday N") written by
+ * the fetch script into standings-history-{code}.json. */
+export interface StandingsHistorySnapshot {
+  matchday: number;
+  table: ApiStandingRow[];
+}
+
+export interface StandingsHistoryFile {
+  competition?: ApiCompetitionRef;
+  fetchedAt?: string;
+  latestMatchday: number;
+  snapshots: StandingsHistorySnapshot[];
+}
+
 export interface ApiSquadMember {
   id: number;
   name: string;

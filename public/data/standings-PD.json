@@ -41,6 +41,25 @@
     {
      "position": 2,
      "team": {
+      "id": 86,
+      "name": "Real Madrid CF",
+      "shortName": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png"
+     },
+     "playedGames": 14,
+     "form": null,
+     "won": 11,
+     "draw": 1,
+     "lost": 2,
+     "points": 34,
+     "goalsFor": 33,
+     "goalsAgainst": 11,
+     "goalDifference": 22
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 78,
       "name": "Club Atlético de Madrid",
       "shortName": "Atleti",
@@ -56,25 +75,6 @@
      "goalsFor": 29,
      "goalsAgainst": 12,
      "goalDifference": 17
-    },
-    {
-     "position": 3,
-     "team": {
-      "id": 86,
-      "name": "Real Madrid CF",
-      "shortName": "Real Madrid",
-      "tla": "RMA",
-      "crest": "https://crests.football-data.org/86.png"
-     },
-     "playedGames": 13,
-     "form": null,
-     "won": 11,
-     "draw": 0,
-     "lost": 2,
-     "points": 33,
-     "goalsFor": 33,
-     "goalsAgainst": 11,
-     "goalDifference": 22
     },
     {
      "position": 4,
@@ -180,12 +180,12 @@
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "form": null,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 5,
-     "points": 16,
+     "points": 17,
      "goalsFor": 18,
      "goalsAgainst": 18,
      "goalDifference": 0

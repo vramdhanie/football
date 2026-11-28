@@ -284,7 +284,7 @@
    "matchday": 1,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 86,
     "name": "Real Madrid CF",
@@ -614,7 +614,7 @@
    "matchday": 2,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 100,
     "name": "AS Roma",
@@ -746,7 +746,7 @@
    "matchday": 3,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 86,
     "name": "Real Madrid CF",
@@ -944,7 +944,7 @@
    "matchday": 4,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 1899,
     "name": "PAE AEK",
@@ -1142,7 +1142,7 @@
    "matchday": 5,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 86,
     "name": "Real Madrid CF",
@@ -1204,11 +1204,11 @@
    },
    "id": 564762,
    "utcDate": "2026-11-28T20:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-28T19:58:39Z",
+   "lastUpdated": "2026-11-28T21:27:10Z",
    "homeTeam": {
     "id": 86,
     "name": "Real Madrid CF",
@@ -1224,11 +1224,11 @@
     "crest": "https://crests.football-data.org/263.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     },
     "halfTime": {
      "home": null,
@@ -1392,7 +1392,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -1746,7 +1746,7 @@
    "matchday": 7,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 86,
     "name": "Real Madrid CF",
@@ -1864,7 +1864,7 @@
    "matchday": 8,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 1887,
     "name": "FK Shakhtar Donetsk",

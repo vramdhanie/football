@@ -100,6 +100,107 @@ function ageFromDob(dateOfBirth) {
   return beforeBirthday ? age - 1 : age;
 }
 
+/**
+ * Builds the week-by-week standings history from a full season of matches:
+ * one table snapshot per matchday N, computed from every finished match
+ * with matchday <= N. Recomputed from scratch on every fetch, so late-played
+ * postponed matches retroactively correct the snapshot of their matchday.
+ *
+ * Sorted by points, goal difference, goals for. This matches the official
+ * tie-break in England/Germany/France; Spain and Italy use head-to-head
+ * records for level teams, so a historical snapshot there can occasionally
+ * order level teams differently than the official table did.
+ */
+function computeStandingsHistory(matches) {
+  const finished = matches.filter(
+    (m) =>
+      (m.status === "FINISHED" || m.status === "AWARDED") &&
+      Number.isInteger(m.matchday) &&
+      m.score?.fullTime?.home != null &&
+      m.score?.fullTime?.away != null,
+  );
+  if (finished.length === 0) return null;
+  const latest = Math.max(...finished.map((m) => m.matchday));
+
+  // Every team in the season, from all fixtures — so teams that haven't
+  // played by matchday N still appear in that snapshot on zero points.
+  const teams = new Map();
+  for (const m of matches) {
+    for (const t of [m.homeTeam, m.awayTeam]) {
+      if (t?.id && !teams.has(t.id)) {
+        teams.set(t.id, {
+          id: t.id,
+          name: t.name,
+          shortName: t.shortName ?? null,
+          tla: t.tla ?? null,
+          crest: t.crest ?? null,
+        });
+      }
+    }
+  }
+
+  const snapshots = [];
+  for (let md = 1; md <= latest; md++) {
+    const rows = new Map();
+    for (const team of teams.values()) {
+      rows.set(team.id, {
+        position: 0,
+        team,
+        playedGames: 0,
+        won: 0,
+        draw: 0,
+        lost: 0,
+        points: 0,
+        goalsFor: 0,
+        goalsAgainst: 0,
+        goalDifference: 0,
+      });
+    }
+    for (const m of finished) {
+      if (m.matchday > md) continue;
+      const home = rows.get(m.homeTeam.id);
+      const away = rows.get(m.awayTeam.id);
+      if (!home || !away) continue;
+      const hg = m.score.fullTime.home;
+      const ag = m.score.fullTime.away;
+      home.playedGames++;
+      away.playedGames++;
+      home.goalsFor += hg;
+      home.goalsAgainst += ag;
+      away.goalsFor += ag;
+      away.goalsAgainst += hg;
+      if (hg > ag) {
+        home.won++;
+        home.points += 3;
+        away.lost++;
+      } else if (hg < ag) {
+        away.won++;
+        away.points += 3;
+        home.lost++;
+      } else {
+        home.draw++;
+        away.draw++;
+        home.points++;
+        away.points++;
+      }
+    }
+    const table = [...rows.values()];
+    for (const r of table) r.goalDifference = r.goalsFor - r.goalsAgainst;
+    table.sort(
+      (a, b) =>
+        b.points - a.points ||
+        b.goalDifference - a.goalDifference ||
+        b.goalsFor - a.goalsFor ||
+        a.team.name.localeCompare(b.team.name),
+    );
+    table.forEach((r, i) => {
+      r.position = i + 1;
+    });
+    snapshots.push({ matchday: md, table });
+  }
+  return { latestMatchday: latest, snapshots };
+}
+
 async function writeJson(filename, data) {
   const file = path.join(DATA_DIR, filename);
   await writeFile(file, JSON.stringify(data, null, 1));
@@ -185,6 +286,19 @@ async function main() {
         fetchedAt: new Date().toISOString(),
         matches,
       });
+      // Same full-season response also yields the standings-history
+      // snapshots for the time slider (domestic leagues only — the CL
+      // league phase has no meaningful week-by-week domestic table here).
+      if (code !== "CL") {
+        const history = computeStandingsHistory(data.matches ?? []);
+        if (history) {
+          await writeJson(`standings-history-${code}.json`, {
+            competition: data.competition,
+            fetchedAt: new Date().toISOString(),
+            ...history,
+          });
+        }
+      }
     } catch (err) {
       errors.push(`fixtures ${code}: ${err.message}`);
     }

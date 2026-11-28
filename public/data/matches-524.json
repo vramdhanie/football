@@ -225,7 +225,7 @@
    "matchday": 1,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 524,
     "name": "Paris Saint-Germain FC",
@@ -489,7 +489,7 @@
    "matchday": 2,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -621,7 +621,7 @@
    "matchday": 3,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 524,
     "name": "Paris Saint-Germain FC",
@@ -819,7 +819,7 @@
    "matchday": 4,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 94,
     "name": "Villarreal CF",
@@ -1017,7 +1017,7 @@
    "matchday": 5,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 524,
     "name": "Paris Saint-Germain FC",
@@ -1079,11 +1079,11 @@
    },
    "id": 559614,
    "utcDate": "2026-11-28T19:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-28T19:55:27Z",
+   "lastUpdated": "2026-11-28T21:27:10Z",
    "homeTeam": {
     "id": 524,
     "name": "Paris Saint-Germain FC",
@@ -1099,11 +1099,11 @@
     "crest": "https://crests.football-data.org/525.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     },
     "halfTime": {
      "home": null,
@@ -1208,7 +1208,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -1444,7 +1444,7 @@
    "matchday": 7,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 7397,
     "name": "Como 1907",
@@ -1562,7 +1562,7 @@
    "matchday": 8,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-11-28T15:20:10Z",
+   "lastUpdated": "2026-11-28T20:20:14Z",
    "homeTeam": {
     "id": 524,
     "name": "Paris Saint-Germain FC",

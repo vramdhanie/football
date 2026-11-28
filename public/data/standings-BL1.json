@@ -136,25 +136,6 @@
     {
      "position": 7,
      "team": {
-      "id": 10,
-      "name": "VfB Stuttgart",
-      "shortName": "Stuttgart",
-      "tla": "VFB",
-      "crest": "https://crests.football-data.org/10.png"
-     },
-     "playedGames": 11,
-     "form": null,
-     "won": 5,
-     "draw": 1,
-     "lost": 5,
-     "points": 16,
-     "goalsFor": 17,
-     "goalsAgainst": 16,
-     "goalDifference": 1
-    },
-    {
-     "position": 8,
-     "team": {
       "id": 19,
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
@@ -164,12 +145,31 @@
      "playedGames": 11,
      "form": null,
      "won": 4,
-     "draw": 3,
-     "lost": 4,
-     "points": 15,
-     "goalsFor": 17,
+     "draw": 4,
+     "lost": 3,
+     "points": 16,
+     "goalsFor": 18,
      "goalsAgainst": 22,
-     "goalDifference": -5
+     "goalDifference": -4
+    },
+    {
+     "position": 8,
+     "team": {
+      "id": 10,
+      "name": "VfB Stuttgart",
+      "shortName": "Stuttgart",
+      "tla": "VFB",
+      "crest": "https://crests.football-data.org/10.png"
+     },
+     "playedGames": 11,
+     "form": null,
+     "won": 4,
+     "draw": 2,
+     "lost": 5,
+     "points": 14,
+     "goalsFor": 17,
+     "goalsAgainst": 17,
+     "goalDifference": 0
     },
     {
      "position": 9,

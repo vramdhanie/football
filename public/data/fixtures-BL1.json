@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/BL1.png"
  },
- "fetchedAt": "2026-11-28T19:01:16.067Z",
+ "fetchedAt": "2026-11-28T20:24:28.651Z",
  "matches": [
   {
    "area": {
@@ -955,11 +955,11 @@
    },
    "id": 565870,
    "utcDate": "2026-11-28T17:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-28T19:00:59Z",
+   "lastUpdated": "2026-11-28T19:30:51Z",
    "homeTeam": {
     "id": 10,
     "name": "VfB Stuttgart",

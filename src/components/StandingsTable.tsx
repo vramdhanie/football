@@ -1,5 +1,7 @@
 "use client";
 
+import { useLayoutEffect, useRef } from "react";
+
 import { TEAM_IDS } from "@/config/teams";
 import type { ApiStandingRow } from "@/lib/types";
 import TeamCrest from "./TeamCrest";
@@ -19,6 +21,33 @@ export default function StandingsTable({ table, focusTeamId, windowSize = 2 }: P
       rows = table.slice(Math.max(0, idx - windowSize), idx + windowSize + 1);
     }
   }
+
+  // FLIP: rows are keyed by team id, so when the table changes (e.g. the
+  // time slider moves to another matchday) each row is measured against
+  // where it was on the previous render and glides to its new position.
+  const rowRefs = useRef(new Map<number, HTMLTableRowElement>());
+  const prevTops = useRef(new Map<number, number>());
+  useLayoutEffect(() => {
+    const tops = prevTops.current;
+    for (const [id, el] of rowRefs.current) {
+      // offsetTop is relative to the table, so scrolling or layout shifts
+      // elsewhere on the page never register as row movement.
+      const top = el.offsetTop;
+      const prev = tops.get(id);
+      if (prev !== undefined) {
+        const dy = prev - top;
+        if (Math.abs(dy) > 1) {
+          el.style.transition = "none";
+          el.style.transform = `translateY(${dy}px)`;
+          // Force a reflow so the jump isn't batched with the transition.
+          void el.getBoundingClientRect();
+          el.style.transition = "transform 400ms cubic-bezier(0.22, 1, 0.36, 1)";
+          el.style.transform = "";
+        }
+      }
+      tops.set(id, top);
+    }
+  });
 
   return (
     <div className="overflow-x-auto rounded-lg border border-white/10">
@@ -41,6 +70,10 @@ export default function StandingsTable({ table, focusTeamId, windowSize = 2 }: P
             return (
               <tr
                 key={row.team.id}
+                ref={(el) => {
+                  if (el) rowRefs.current.set(row.team.id, el);
+                  else rowRefs.current.delete(row.team.id);
+                }}
                 className={`border-b border-white/5 last:border-0 ${
                   tracked ? "bg-amber-400/10 font-medium text-white" : "text-neutral-300"
                 }`}

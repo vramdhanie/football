@@ -109,6 +109,37 @@
   },
   {
    "player": {
+    "id": 156808,
+    "name": "Sepe Elye Wahi",
+    "firstName": "Elye",
+    "lastName": "Wahi",
+    "dateOfBirth": "2003-01-02",
+    "nationality": "Ivory Coast",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-06-05T10:52:36Z"
+   },
+   "team": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice",
+    "tla": "NIC",
+    "crest": "https://crests.football-data.org/522.png",
+    "address": "35, avenue du Ray Nice 06100",
+    "website": "http://www.ogcnice.com",
+    "founded": 1904,
+    "clubColors": "Red / Black",
+    "venue": "Stade de Nice",
+    "lastUpdated": "2022-02-19T08:51:11Z"
+   },
+   "playedMatches": 11,
+   "goals": 7,
+   "assists": 2,
+   "penalties": 2
+  },
+  {
+   "player": {
     "id": 128242,
     "name": "Cameron Archer",
     "firstName": "Cameron",
@@ -137,37 +168,6 @@
    "goals": 6,
    "assists": null,
    "penalties": null
-  },
-  {
-   "player": {
-    "id": 156808,
-    "name": "Sepe Elye Wahi",
-    "firstName": "Elye",
-    "lastName": "Wahi",
-    "dateOfBirth": "2003-01-02",
-    "nationality": "Ivory Coast",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-06-05T10:52:36Z"
-   },
-   "team": {
-    "id": 522,
-    "name": "OGC Nice",
-    "shortName": "Nice",
-    "tla": "NIC",
-    "crest": "https://crests.football-data.org/522.png",
-    "address": "35, avenue du Ray Nice 06100",
-    "website": "http://www.ogcnice.com",
-    "founded": 1904,
-    "clubColors": "Red / Black",
-    "venue": "Stade de Nice",
-    "lastUpdated": "2022-02-19T08:51:11Z"
-   },
-   "playedMatches": 11,
-   "goals": 6,
-   "assists": 2,
-   "penalties": 2
   },
   {
    "player": {
