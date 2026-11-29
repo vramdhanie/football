@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/FL1.png"
  },
- "fetchedAt": "2026-11-29T03:51:05.811Z",
+ "fetchedAt": "2026-11-29T19:28:21.448Z",
  "matches": [
   {
    "area": {
@@ -955,11 +955,11 @@
    },
    "id": 559619,
    "utcDate": "2026-11-29T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-29T01:32:00Z",
+   "lastUpdated": "2026-11-29T16:04:59Z",
    "homeTeam": {
     "id": 519,
     "name": "AJ Auxerre",
@@ -975,21 +975,28 @@
     "crest": "https://crests.football-data.org/516.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 2
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 43918,
+     "name": "François Letexier",
+     "type": "REFEREE",
+     "nationality": "France"
+    }
+   ]
   },
   {
    "area": {
@@ -1014,11 +1021,11 @@
    },
    "id": 559618,
    "utcDate": "2026-11-29T16:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-29T01:32:01Z",
+   "lastUpdated": "2026-11-29T18:25:15Z",
    "homeTeam": {
     "id": 511,
     "name": "Toulouse FC",
@@ -1034,21 +1041,28 @@
     "crest": "https://crests.football-data.org/529.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 57084,
+     "name": "Guillaume Paradis",
+     "type": "REFEREE",
+     "nationality": "France"
+    }
+   ]
   },
   {
    "area": {
@@ -1107,7 +1121,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 15548,
+     "name": "Jérôme Brisard",
+     "type": "REFEREE",
+     "nationality": "France"
+    }
+   ]
   },
   {
    "area": {

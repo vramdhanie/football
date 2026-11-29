@@ -40,8 +40,8 @@
     "venue": "Etihad Stadium",
     "lastUpdated": "2022-02-10T19:48:37Z"
    },
-   "playedMatches": 11,
-   "goals": 9,
+   "playedMatches": 12,
+   "goals": 10,
    "assists": null,
    "penalties": null
   },
@@ -71,7 +71,7 @@
     "venue": "Anfield",
     "lastUpdated": "2022-02-10T19:30:22Z"
    },
-   "playedMatches": 10,
+   "playedMatches": 11,
    "goals": 7,
    "assists": null,
    "penalties": null
@@ -102,7 +102,38 @@
     "venue": "Goodison Park",
     "lastUpdated": "2022-02-10T19:47:42Z"
    },
-   "playedMatches": 11,
+   "playedMatches": 12,
+   "goals": 6,
+   "assists": 1,
+   "penalties": null
+  },
+  {
+   "player": {
+    "id": 6396,
+    "name": "Marcus Tavernier",
+    "firstName": "Marcus",
+    "lastName": "Tavernier",
+    "dateOfBirth": "1999-03-22",
+    "nationality": "England",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-10-12T12:45:26Z"
+   },
+   "team": {
+    "id": 1044,
+    "name": "AFC Bournemouth",
+    "shortName": "Bournemouth",
+    "tla": "BOU",
+    "crest": "https://crests.football-data.org/bournemouth.png",
+    "address": "Dean Court, Kings Park Bournemouth BH7 7AF",
+    "website": "http://www.afcb.co.uk",
+    "founded": 1890,
+    "clubColors": "Red / Black",
+    "venue": "Vitality Stadium",
+    "lastUpdated": "2024-08-29T08:54:34Z"
+   },
+   "playedMatches": 12,
    "goals": 6,
    "assists": 1,
    "penalties": null
@@ -164,40 +195,9 @@
     "venue": "Vitality Stadium",
     "lastUpdated": "2024-08-29T08:54:34Z"
    },
-   "playedMatches": 11,
+   "playedMatches": 12,
    "goals": 6,
-   "assists": 4,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 6396,
-    "name": "Marcus Tavernier",
-    "firstName": "Marcus",
-    "lastName": "Tavernier",
-    "dateOfBirth": "1999-03-22",
-    "nationality": "England",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-10-12T12:45:26Z"
-   },
-   "team": {
-    "id": 1044,
-    "name": "AFC Bournemouth",
-    "shortName": "Bournemouth",
-    "tla": "BOU",
-    "crest": "https://crests.football-data.org/bournemouth.png",
-    "address": "Dean Court, Kings Park Bournemouth BH7 7AF",
-    "website": "http://www.afcb.co.uk",
-    "founded": 1890,
-    "clubColors": "Red / Black",
-    "venue": "Vitality Stadium",
-    "lastUpdated": "2024-08-29T08:54:34Z"
-   },
-   "playedMatches": 11,
-   "goals": 5,
-   "assists": 1,
+   "assists": 5,
    "penalties": null
   },
   {

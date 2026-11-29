@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-11-29T03:50:58.556Z",
+ "fetchedAt": "2026-11-29T19:28:14.172Z",
  "matches": [
   {
    "area": {
@@ -955,11 +955,11 @@
    },
    "id": 564761,
    "utcDate": "2026-11-29T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-29T01:32:00Z",
+   "lastUpdated": "2026-11-29T15:08:47Z",
    "homeTeam": {
     "id": 95,
     "name": "Valencia CF",
@@ -975,21 +975,28 @@
     "crest": "https://crests.football-data.org/79.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 80747,
+     "name": "Javier Alberola Rojas",
+     "type": "REFEREE",
+     "nationality": null
+    }
+   ]
   },
   {
    "area": {
@@ -1014,11 +1021,11 @@
    },
    "id": 564766,
    "utcDate": "2026-11-29T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-29T00:20:25Z",
+   "lastUpdated": "2026-11-29T17:17:31Z",
    "homeTeam": {
     "id": 560,
     "name": "RC Deportivo La Coruña",
@@ -1034,21 +1041,28 @@
     "crest": "https://crests.football-data.org/81.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 5
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 2
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 57930,
+     "name": "Isidro Díaz de Mera",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {
@@ -1073,11 +1087,11 @@
    },
    "id": 564758,
    "utcDate": "2026-11-29T17:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-11-29T01:32:01Z",
+   "lastUpdated": "2026-11-29T19:27:39Z",
    "homeTeam": {
     "id": 558,
     "name": "RC Celta de Vigo",
@@ -1093,21 +1107,28 @@
     "crest": "https://crests.football-data.org/94.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 214122,
+     "name": "Jon González Esteban",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {
@@ -1166,7 +1187,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 265471,
+     "name": "Carlos Muñiz Muñoz",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {
