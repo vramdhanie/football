@@ -53,9 +53,9 @@
      "draw": 2,
      "lost": 1,
      "points": 32,
-     "goalsFor": 33,
+     "goalsFor": 36,
      "goalsAgainst": 17,
-     "goalDifference": 16
+     "goalDifference": 19
     },
     {
      "position": 3,
@@ -206,8 +206,8 @@
      "lost": 7,
      "points": 16,
      "goalsFor": 13,
-     "goalsAgainst": 17,
-     "goalDifference": -4
+     "goalsAgainst": 20,
+     "goalDifference": -7
     },
     {
      "position": 11,

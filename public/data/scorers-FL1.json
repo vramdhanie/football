@@ -47,6 +47,37 @@
   },
   {
    "player": {
+    "id": 156808,
+    "name": "Sepe Elye Wahi",
+    "firstName": "Elye",
+    "lastName": "Wahi",
+    "dateOfBirth": "2003-01-02",
+    "nationality": "Ivory Coast",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-06-05T10:52:36Z"
+   },
+   "team": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice",
+    "tla": "NIC",
+    "crest": "https://crests.football-data.org/522.png",
+    "address": "35, avenue du Ray Nice 06100",
+    "website": "http://www.ogcnice.com",
+    "founded": 1904,
+    "clubColors": "Red / Black",
+    "venue": "Stade de Nice",
+    "lastUpdated": "2022-02-19T08:51:11Z"
+   },
+   "playedMatches": 11,
+   "goals": 9,
+   "assists": 2,
+   "penalties": 2
+  },
+  {
+   "player": {
     "id": 8476,
     "name": "Amine Gouiri",
     "firstName": "Amine",
@@ -109,34 +140,34 @@
   },
   {
    "player": {
-    "id": 156808,
-    "name": "Sepe Elye Wahi",
-    "firstName": "Elye",
-    "lastName": "Wahi",
-    "dateOfBirth": "2003-01-02",
-    "nationality": "Ivory Coast",
+    "id": 124178,
+    "name": "Louis Mafouta",
+    "firstName": "Louis",
+    "lastName": "Mafouta",
+    "dateOfBirth": "1994-07-02",
+    "nationality": "Central African Republic",
     "section": "Offence",
     "position": null,
     "shirtNumber": null,
-    "lastUpdated": "2026-06-05T10:52:36Z"
+    "lastUpdated": "2026-07-27T19:57:38Z"
    },
    "team": {
-    "id": 522,
-    "name": "OGC Nice",
-    "shortName": "Nice",
-    "tla": "NIC",
-    "crest": "https://crests.football-data.org/522.png",
-    "address": "35, avenue du Ray Nice 06100",
-    "website": "http://www.ogcnice.com",
-    "founded": 1904,
-    "clubColors": "Red / Black",
-    "venue": "Stade de Nice",
-    "lastUpdated": "2022-02-19T08:51:11Z"
+    "id": 535,
+    "name": "Le Mans FC",
+    "shortName": "Le Mans",
+    "tla": "LMF",
+    "crest": "https://crests.football-data.org/535.png",
+    "address": "La Pincenardière Le Mans 72230",
+    "website": "http://www.lemansfc.fr/",
+    "founded": 1985,
+    "clubColors": "Red / Yellow",
+    "venue": "MMArena",
+    "lastUpdated": "2026-09-21T11:19:51Z"
    },
-   "playedMatches": 11,
-   "goals": 7,
-   "assists": 2,
-   "penalties": 2
+   "playedMatches": 12,
+   "goals": 6,
+   "assists": null,
+   "penalties": 1
   },
   {
    "player": {
@@ -261,37 +292,6 @@
    "goals": 5,
    "assists": 9,
    "penalties": 3
-  },
-  {
-   "player": {
-    "id": 124178,
-    "name": "Louis Mafouta",
-    "firstName": "Louis",
-    "lastName": "Mafouta",
-    "dateOfBirth": "1994-07-02",
-    "nationality": "Central African Republic",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-07-27T19:57:38Z"
-   },
-   "team": {
-    "id": 535,
-    "name": "Le Mans FC",
-    "shortName": "Le Mans",
-    "tla": "LMF",
-    "crest": "https://crests.football-data.org/535.png",
-    "address": "La Pincenardière Le Mans 72230",
-    "website": "http://www.lemansfc.fr/",
-    "founded": 1985,
-    "clubColors": "Red / Yellow",
-    "venue": "MMArena",
-    "lastUpdated": "2026-09-21T11:19:51Z"
-   },
-   "playedMatches": 12,
-   "goals": 5,
-   "assists": null,
-   "penalties": 1
   },
   {
    "player": {

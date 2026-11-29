@@ -41,25 +41,6 @@
     {
      "position": 2,
      "team": {
-      "id": 86,
-      "name": "Real Madrid CF",
-      "shortName": "Real Madrid",
-      "tla": "RMA",
-      "crest": "https://crests.football-data.org/86.png"
-     },
-     "playedGames": 14,
-     "form": null,
-     "won": 11,
-     "draw": 1,
-     "lost": 2,
-     "points": 34,
-     "goalsFor": 33,
-     "goalsAgainst": 11,
-     "goalDifference": 22
-    },
-    {
-     "position": 3,
-     "team": {
       "id": 78,
       "name": "Club Atlético de Madrid",
       "shortName": "Atleti",
@@ -75,6 +56,25 @@
      "goalsFor": 29,
      "goalsAgainst": 12,
      "goalDifference": 17
+    },
+    {
+     "position": 3,
+     "team": {
+      "id": 86,
+      "name": "Real Madrid CF",
+      "shortName": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png"
+     },
+     "playedGames": 14,
+     "form": null,
+     "won": 11,
+     "draw": 0,
+     "lost": 3,
+     "points": 33,
+     "goalsFor": 34,
+     "goalsAgainst": 13,
+     "goalDifference": 21
     },
     {
      "position": 4,
@@ -155,6 +155,25 @@
     {
      "position": 8,
      "team": {
+      "id": 263,
+      "name": "Deportivo Alavés",
+      "shortName": "Alavés",
+      "tla": "ALA",
+      "crest": "https://crests.football-data.org/263.png"
+     },
+     "playedGames": 14,
+     "form": null,
+     "won": 5,
+     "draw": 4,
+     "lost": 5,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 19,
+     "goalDifference": 1
+    },
+    {
+     "position": 9,
+     "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC",
@@ -170,25 +189,6 @@
      "goalsFor": 18,
      "goalsAgainst": 20,
      "goalDifference": -2
-    },
-    {
-     "position": 9,
-     "team": {
-      "id": 263,
-      "name": "Deportivo Alavés",
-      "shortName": "Alavés",
-      "tla": "ALA",
-      "crest": "https://crests.football-data.org/263.png"
-     },
-     "playedGames": 14,
-     "form": null,
-     "won": 4,
-     "draw": 5,
-     "lost": 5,
-     "points": 17,
-     "goalsFor": 18,
-     "goalsAgainst": 18,
-     "goalDifference": 0
     },
     {
      "position": 10,
