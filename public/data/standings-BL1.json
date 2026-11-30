@@ -30,13 +30,13 @@
      },
      "playedGames": 11,
      "form": null,
-     "won": 8,
+     "won": 7,
      "draw": 3,
-     "lost": 0,
-     "points": 27,
+     "lost": 1,
+     "points": 24,
      "goalsFor": 18,
-     "goalsAgainst": 7,
-     "goalDifference": 11
+     "goalsAgainst": 9,
+     "goalDifference": 9
     },
     {
      "position": 2,
@@ -106,16 +106,16 @@
      },
      "playedGames": 11,
      "form": null,
-     "won": 6,
+     "won": 7,
      "draw": 1,
-     "lost": 4,
-     "points": 19,
-     "goalsFor": 24,
+     "lost": 3,
+     "points": 22,
+     "goalsFor": 26,
      "goalsAgainst": 18,
-     "goalDifference": 6
+     "goalDifference": 8
     },
     {
-     "position": 5,
+     "position": 6,
      "team": {
       "id": 12,
       "name": "SV Werder Bremen",
