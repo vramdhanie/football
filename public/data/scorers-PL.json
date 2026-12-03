@@ -40,8 +40,8 @@
     "venue": "Etihad Stadium",
     "lastUpdated": "2022-02-10T19:48:37Z"
    },
-   "playedMatches": 12,
-   "goals": 10,
+   "playedMatches": 13,
+   "goals": 11,
    "assists": null,
    "penalties": null
   },
@@ -71,7 +71,7 @@
     "venue": "Anfield",
     "lastUpdated": "2022-02-10T19:30:22Z"
    },
-   "playedMatches": 11,
+   "playedMatches": 12,
    "goals": 7,
    "assists": null,
    "penalties": null
@@ -102,9 +102,9 @@
     "venue": "Goodison Park",
     "lastUpdated": "2022-02-10T19:47:42Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 6,
-   "assists": 1,
+   "assists": 2,
    "penalties": null
   },
   {
@@ -133,10 +133,41 @@
     "venue": "Vitality Stadium",
     "lastUpdated": "2024-08-29T08:54:34Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 6,
    "assists": 1,
    "penalties": null
+  },
+  {
+   "player": {
+    "id": 8076,
+    "name": "Harvey Barnes",
+    "firstName": "Harvey",
+    "lastName": "Barnes",
+    "dateOfBirth": "1997-12-09",
+    "nationality": "England",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-07-15T09:25:44Z"
+   },
+   "team": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "tla": "NEW",
+    "crest": "https://crests.football-data.org/67.png",
+    "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+    "website": "http://www.nufc.co.uk",
+    "founded": 1881,
+    "clubColors": "Black / White",
+    "venue": "St. James' Park",
+    "lastUpdated": "2022-09-28T18:51:07Z"
+   },
+   "playedMatches": 13,
+   "goals": 6,
+   "assists": 2,
+   "penalties": 1
   },
   {
    "player": {
@@ -164,7 +195,7 @@
     "venue": "Villa Park",
     "lastUpdated": "2022-04-03T16:22:14Z"
    },
-   "playedMatches": 11,
+   "playedMatches": 12,
    "goals": 6,
    "assists": 1,
    "penalties": null
@@ -195,10 +226,41 @@
     "venue": "Vitality Stadium",
     "lastUpdated": "2024-08-29T08:54:34Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 6,
    "assists": 5,
    "penalties": null
+  },
+  {
+   "player": {
+    "id": 4359,
+    "name": "Oliver McBurnie",
+    "firstName": "Oliver",
+    "lastName": "McBurnie",
+    "dateOfBirth": "1996-06-04",
+    "nationality": "Scotland",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-07-15T09:25:44Z"
+   },
+   "team": {
+    "id": 322,
+    "name": "Hull City AFC",
+    "shortName": "Hull City",
+    "tla": "HUL",
+    "crest": "https://crests.football-data.org/322.png",
+    "address": "Walton Street Hull HU3 6HU",
+    "website": "http://www.hullcitytigers.com",
+    "founded": 1904,
+    "clubColors": "Orange / Black",
+    "venue": "Kingston Communications Stadium",
+    "lastUpdated": "2022-02-22T14:19:00Z"
+   },
+   "playedMatches": 13,
+   "goals": 6,
+   "assists": 3,
+   "penalties": 2
   },
   {
    "player": {
@@ -257,72 +319,10 @@
     "venue": "Stamford Bridge",
     "lastUpdated": "2022-02-10T19:24:40Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 5,
    "assists": 2,
    "penalties": null
-  },
-  {
-   "player": {
-    "id": 133242,
-    "name": "Rayan Cherki",
-    "firstName": "Rayan",
-    "lastName": "Cherki",
-    "dateOfBirth": "2003-08-17",
-    "nationality": "France",
-    "section": "Midfield",
-    "position": null,
-    "shirtNumber": 18,
-    "lastUpdated": "2026-06-01T11:16:30Z"
-   },
-   "team": {
-    "id": 65,
-    "name": "Manchester City FC",
-    "shortName": "Man City",
-    "tla": "MCI",
-    "crest": "https://crests.football-data.org/65.png",
-    "address": "SportCity Manchester M11 3FF",
-    "website": "https://www.mancity.com",
-    "founded": 1880,
-    "clubColors": "Sky Blue / White",
-    "venue": "Etihad Stadium",
-    "lastUpdated": "2022-02-10T19:48:37Z"
-   },
-   "playedMatches": 11,
-   "goals": 5,
-   "assists": 2,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 7839,
-    "name": "Dominic Calvert-Lewin",
-    "firstName": "Dominic",
-    "lastName": "Calvert-Lewin",
-    "dateOfBirth": "1997-03-16",
-    "nationality": "England",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-07-15T09:25:44Z"
-   },
-   "team": {
-    "id": 341,
-    "name": "Leeds United FC",
-    "shortName": "Leeds United",
-    "tla": "LEE",
-    "crest": "https://crests.football-data.org/341.png",
-    "address": "Elland Road Leeds LS11 0ES",
-    "website": "http://www.leedsunited.com",
-    "founded": 1904,
-    "clubColors": "White / Blue",
-    "venue": "Elland Road",
-    "lastUpdated": "2022-02-10T19:27:14Z"
-   },
-   "playedMatches": 12,
-   "goals": 5,
-   "assists": 2,
-   "penalties": 1
   }
  ]
 }

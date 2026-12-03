@@ -40,10 +40,10 @@
     "venue": "Camp Nou",
     "lastUpdated": "2024-07-29T17:09:22Z"
    },
-   "playedMatches": 13,
-   "goals": 18,
+   "playedMatches": 14,
+   "goals": 19,
    "assists": 2,
-   "penalties": 3
+   "penalties": 4
   },
   {
    "player": {
@@ -71,7 +71,7 @@
     "venue": "Estadio Santiago Bernabéu",
     "lastUpdated": "2022-02-19T08:59:31Z"
    },
-   "playedMatches": 14,
+   "playedMatches": 15,
    "goals": 14,
    "assists": 3,
    "penalties": 3
@@ -133,8 +133,8 @@
     "venue": "Camp Nou",
     "lastUpdated": "2024-07-29T17:09:22Z"
    },
-   "playedMatches": 14,
-   "goals": 11,
+   "playedMatches": 15,
+   "goals": 12,
    "assists": 11,
    "penalties": 1
   },
