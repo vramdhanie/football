@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/PL.png"
  },
- "fetchedAt": "2026-12-03T13:37:01.025Z",
+ "fetchedAt": "2026-12-04T11:35:57.198Z",
  "latestMatchday": 13,
  "snapshots": [
   {
@@ -4521,6 +4521,24 @@
     {
      "position": 8,
      "team": {
+      "id": 73,
+      "name": "Tottenham Hotspur FC",
+      "shortName": "Tottenham",
+      "tla": "TOT",
+      "crest": "https://crests.football-data.org/73.png"
+     },
+     "playedGames": 13,
+     "won": 5,
+     "draw": 4,
+     "lost": 4,
+     "points": 19,
+     "goalsFor": 15,
+     "goalsAgainst": 12,
+     "goalDifference": 3
+    },
+    {
+     "position": 9,
+     "team": {
       "id": 61,
       "name": "Chelsea FC",
       "shortName": "Chelsea",
@@ -4537,7 +4555,7 @@
      "goalDifference": 0
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 67,
       "name": "Newcastle United FC",
@@ -4555,7 +4573,7 @@
      "goalDifference": -1
     },
     {
-     "position": 10,
+     "position": 11,
      "team": {
       "id": 322,
       "name": "Hull City AFC",
@@ -4570,24 +4588,6 @@
      "points": 18,
      "goalsFor": 17,
      "goalsAgainst": 14,
-     "goalDifference": 3
-    },
-    {
-     "position": 11,
-     "team": {
-      "id": 73,
-      "name": "Tottenham Hotspur FC",
-      "shortName": "Tottenham",
-      "tla": "TOT",
-      "crest": "https://crests.football-data.org/73.png"
-     },
-     "playedGames": 12,
-     "won": 5,
-     "draw": 3,
-     "lost": 4,
-     "points": 18,
-     "goalsFor": 14,
-     "goalsAgainst": 11,
      "goalDifference": 3
     },
     {
@@ -4665,6 +4665,24 @@
     {
      "position": 16,
      "team": {
+      "id": 63,
+      "name": "Fulham FC",
+      "shortName": "Fulham",
+      "tla": "FUL",
+      "crest": "https://crests.football-data.org/63.png"
+     },
+     "playedGames": 13,
+     "won": 2,
+     "draw": 6,
+     "lost": 5,
+     "points": 12,
+     "goalsFor": 13,
+     "goalsAgainst": 16,
+     "goalDifference": -3
+    },
+    {
+     "position": 17,
+     "team": {
       "id": 349,
       "name": "Ipswich Town FC",
       "shortName": "Ipswich Town",
@@ -4679,24 +4697,6 @@
      "goalsFor": 17,
      "goalsAgainst": 26,
      "goalDifference": -9
-    },
-    {
-     "position": 17,
-     "team": {
-      "id": 63,
-      "name": "Fulham FC",
-      "shortName": "Fulham",
-      "tla": "FUL",
-      "crest": "https://crests.football-data.org/63.png"
-     },
-     "playedGames": 12,
-     "won": 2,
-     "draw": 5,
-     "lost": 5,
-     "points": 11,
-     "goalsFor": 12,
-     "goalsAgainst": 15,
-     "goalDifference": -3
     },
     {
      "position": 18,
