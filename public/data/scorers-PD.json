@@ -171,6 +171,37 @@
   },
   {
    "player": {
+    "id": 180218,
+    "name": "Roberto Fernández",
+    "firstName": "",
+    "lastName": "Roberto Fernández",
+    "dateOfBirth": "2002-07-03",
+    "nationality": "Spain",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-08-09T17:00:03Z"
+   },
+   "team": {
+    "id": 80,
+    "name": "RCD Espanyol de Barcelona",
+    "shortName": "Espanyol",
+    "tla": "ESP",
+    "crest": "https://crests.football-data.org/80.png",
+    "address": "Avenida Baix Llobregat, 100 Cornellà de Llobregat 08940",
+    "website": "http://www.rcdespanyol.com",
+    "founded": 1900,
+    "clubColors": "Blue / White",
+    "venue": "RCDE Stadium",
+    "lastUpdated": "2024-07-29T17:09:12Z"
+   },
+   "playedMatches": 15,
+   "goals": 8,
+   "assists": null,
+   "penalties": null
+  },
+  {
+   "player": {
     "id": 214533,
     "name": "Fermín López",
     "firstName": "",
@@ -198,37 +229,6 @@
    "playedMatches": 13,
    "goals": 8,
    "assists": 5,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 180218,
-    "name": "Roberto Fernández",
-    "firstName": "",
-    "lastName": "Roberto Fernández",
-    "dateOfBirth": "2002-07-03",
-    "nationality": "Spain",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-08-09T17:00:03Z"
-   },
-   "team": {
-    "id": 80,
-    "name": "RCD Espanyol de Barcelona",
-    "shortName": "Espanyol",
-    "tla": "ESP",
-    "crest": "https://crests.football-data.org/80.png",
-    "address": "Avenida Baix Llobregat, 100 Cornellà de Llobregat 08940",
-    "website": "http://www.rcdespanyol.com",
-    "founded": 1900,
-    "clubColors": "Blue / White",
-    "venue": "RCDE Stadium",
-    "lastUpdated": "2024-07-29T17:09:12Z"
-   },
-   "playedMatches": 14,
-   "goals": 7,
-   "assists": null,
    "penalties": null
   },
   {
@@ -264,6 +264,37 @@
   },
   {
    "player": {
+    "id": 11113,
+    "name": "Lucas Boyé",
+    "firstName": "Lucas",
+    "lastName": "Boyé",
+    "dateOfBirth": "1996-02-28",
+    "nationality": "Argentina",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2024-08-05T08:21:33Z"
+   },
+   "team": {
+    "id": 263,
+    "name": "Deportivo Alavés",
+    "shortName": "Alavés",
+    "tla": "ALA",
+    "crest": "https://crests.football-data.org/263.png",
+    "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+    "website": "http://www.alaves.com",
+    "founded": 1921,
+    "clubColors": "Blue / White",
+    "venue": "Estadio de Mendizorroza",
+    "lastUpdated": "2022-02-19T08:23:45Z"
+   },
+   "playedMatches": 14,
+   "goals": 7,
+   "assists": 1,
+   "penalties": 2
+  },
+  {
+   "player": {
     "id": 221308,
     "name": "Adrián",
     "firstName": "",
@@ -291,37 +322,6 @@
    "playedMatches": 10,
    "goals": 7,
    "assists": 1,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 7801,
-    "name": "Pierre-Emerick Aubameyang",
-    "firstName": "Pierre-Emerick",
-    "lastName": "Aubameyang",
-    "dateOfBirth": "1989-06-18",
-    "nationality": "Gabon",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-08-09T17:00:06Z"
-   },
-   "team": {
-    "id": 560,
-    "name": "RC Deportivo La Coruña",
-    "shortName": "Deportivo",
-    "tla": "DEP",
-    "crest": "https://crests.football-data.org/560.png",
-    "address": "Plaza de Pontevedra, 19 A Coruña 15003",
-    "website": "http://www.rcdeportivo.es",
-    "founded": 1906,
-    "clubColors": "Blue / White",
-    "venue": "Estadio Abanca-Riazor",
-    "lastUpdated": "2024-07-29T17:11:14Z"
-   },
-   "playedMatches": 11,
-   "goals": 6,
-   "assists": 2,
    "penalties": null
   }
  ]

@@ -6,7 +6,7 @@
   "type": "CUP",
   "emblem": "https://crests.football-data.org/CL.png"
  },
- "fetchedAt": "2026-12-04T11:36:33.179Z",
+ "fetchedAt": "2026-12-05T04:32:54.581Z",
  "matches": [
   {
    "area": {
@@ -35,7 +35,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 94,
     "name": "Villarreal CF",
@@ -94,7 +94,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 5720,
     "name": "Viking FK",
@@ -153,7 +153,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 81,
     "name": "FC Barcelona",
@@ -212,7 +212,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -271,7 +271,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 5,
     "name": "FC Bayern München",
@@ -330,7 +330,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 113,
     "name": "SSC Napoli",
@@ -389,7 +389,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 100,
     "name": "AS Roma",
@@ -448,7 +448,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -507,7 +507,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 1899,
     "name": "PAE AEK",
@@ -566,7 +566,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 90,
     "name": "Real Betis Balompié",
@@ -625,7 +625,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 7509,
     "name": "ŠK Slovan Bratislava",
@@ -684,7 +684,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -743,7 +743,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 4,
     "name": "Borussia Dortmund",
@@ -802,7 +802,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 674,
     "name": "PSV",
@@ -861,7 +861,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -920,7 +920,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 546,
     "name": "Racing Club de Lens",
@@ -979,7 +979,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 2016,
     "name": "LASK Linz",
@@ -1038,7 +1038,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-04T00:20:29Z",
+   "lastUpdated": "2026-12-05T00:20:28Z",
    "homeTeam": {
     "id": 10,
     "name": "VfB Stuttgart",

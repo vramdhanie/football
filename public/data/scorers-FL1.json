@@ -171,6 +171,37 @@
   },
   {
    "player": {
+    "id": 33154,
+    "name": "Ferrán Torres",
+    "firstName": "",
+    "lastName": "Ferran Torres",
+    "dateOfBirth": "2000-02-29",
+    "nationality": "Spain",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-08-09T17:00:05Z"
+   },
+   "team": {
+    "id": 524,
+    "name": "Paris Saint-Germain FC",
+    "shortName": "PSG",
+    "tla": "PSG",
+    "crest": "https://crests.football-data.org/524.png",
+    "address": "24, rue de Commandant Guibaud Paris 7501",
+    "website": "http://www.psg.fr",
+    "founded": 1904,
+    "clubColors": "Red / Blue / White",
+    "venue": "Parc des Princes",
+    "lastUpdated": "2022-02-10T19:07:11Z"
+   },
+   "playedMatches": 13,
+   "goals": 6,
+   "assists": 1,
+   "penalties": null
+  },
+  {
+   "player": {
     "id": 128242,
     "name": "Cameron Archer",
     "firstName": "Cameron",
@@ -226,7 +257,7 @@
     "venue": "Stadium Municipal",
     "lastUpdated": "2026-07-04T12:07:20Z"
    },
-   "playedMatches": 10,
+   "playedMatches": 11,
    "goals": 6,
    "assists": 2,
    "penalties": 3
@@ -292,37 +323,6 @@
    "goals": 6,
    "assists": null,
    "penalties": 1
-  },
-  {
-   "player": {
-    "id": 3370,
-    "name": "Florian Thauvin",
-    "firstName": "Florian",
-    "lastName": "Thauvin",
-    "dateOfBirth": "1993-01-26",
-    "nationality": "France",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": 26,
-    "lastUpdated": "2025-02-18T17:35:56Z"
-   },
-   "team": {
-    "id": 546,
-    "name": "Racing Club de Lens",
-    "shortName": "RC Lens",
-    "tla": "RCL",
-    "crest": "https://crests.football-data.org/546.png",
-    "address": "33 rue Arthur Lamendin Avion 62210",
-    "website": "http://www.rclens.fr",
-    "founded": 1906,
-    "clubColors": "Red / Yellow",
-    "venue": "Stade Bollaert-Delelis",
-    "lastUpdated": "2026-01-19T12:05:38Z"
-   },
-   "playedMatches": 12,
-   "goals": 5,
-   "assists": 9,
-   "penalties": 3
   }
  ]
 }
