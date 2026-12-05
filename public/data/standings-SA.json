@@ -66,14 +66,14 @@
       "tla": "INT",
       "crest": "https://crests.football-data.org/108.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "form": null,
      "won": 10,
-     "draw": 2,
+     "draw": 3,
      "lost": 1,
-     "points": 32,
-     "goalsFor": 36,
-     "goalsAgainst": 17,
+     "points": 33,
+     "goalsFor": 40,
+     "goalsAgainst": 21,
      "goalDifference": 19
     },
     {
@@ -104,15 +104,15 @@
       "tla": "COM",
       "crest": "https://crests.football-data.org/7397.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "form": null,
      "won": 9,
      "draw": 2,
-     "lost": 2,
+     "lost": 3,
      "points": 29,
      "goalsFor": 23,
-     "goalsAgainst": 10,
-     "goalDifference": 13
+     "goalsAgainst": 12,
+     "goalDifference": 11
     },
     {
      "position": 6,
@@ -123,14 +123,14 @@
       "tla": "FRO",
       "crest": "https://crests.football-data.org/470.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "form": null,
      "won": 7,
-     "draw": 2,
+     "draw": 3,
      "lost": 4,
-     "points": 23,
-     "goalsFor": 28,
-     "goalsAgainst": 20,
+     "points": 24,
+     "goalsFor": 32,
+     "goalsAgainst": 24,
      "goalDifference": 8
     },
     {
@@ -275,15 +275,15 @@
       "tla": "MON",
       "crest": "https://crests.football-data.org/5911.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "form": null,
-     "won": 3,
+     "won": 4,
      "draw": 1,
      "lost": 9,
-     "points": 10,
-     "goalsFor": 20,
+     "points": 13,
+     "goalsFor": 22,
      "goalsAgainst": 29,
-     "goalDifference": -9
+     "goalDifference": -7
     },
     {
      "position": 15,

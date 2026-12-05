@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-05T04:32:39.929Z",
+ "fetchedAt": "2026-12-05T19:26:34.362Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -5257,14 +5257,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -5305,6 +5305,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -5321,7 +5357,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -5337,42 +5373,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -5437,14 +5437,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -5622,14 +5622,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -5670,6 +5670,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -5686,7 +5722,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -5702,42 +5738,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -5802,14 +5802,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -5987,14 +5987,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -6035,6 +6035,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -6051,7 +6087,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -6067,42 +6103,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -6167,14 +6167,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -6352,14 +6352,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -6400,6 +6400,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -6416,7 +6452,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -6432,42 +6468,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -6532,14 +6532,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -6717,14 +6717,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -6765,6 +6765,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -6781,7 +6817,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -6797,42 +6833,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -6897,14 +6897,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -7082,14 +7082,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -7130,6 +7130,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -7146,7 +7182,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -7162,42 +7198,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -7262,14 +7262,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -7447,14 +7447,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -7495,6 +7495,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -7511,7 +7547,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -7527,42 +7563,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -7627,14 +7627,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -7812,14 +7812,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -7860,6 +7860,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -7876,7 +7912,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -7892,42 +7928,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -7992,14 +7992,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
@@ -8177,14 +8177,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 6,
      "draw": 2,
-     "lost": 6,
+     "lost": 7,
      "points": 20,
-     "goalsFor": 23,
-     "goalsAgainst": 33,
-     "goalDifference": -10
+     "goalsFor": 24,
+     "goalsAgainst": 35,
+     "goalDifference": -11
     },
     {
      "position": 9,
@@ -8225,6 +8225,42 @@
     {
      "position": 11,
      "team": {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 23,
+     "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 14,
+     "won": 5,
+     "draw": 3,
+     "lost": 6,
+     "points": 18,
+     "goalsFor": 18,
+     "goalsAgainst": 23,
+     "goalDifference": -5
+    },
+    {
+     "position": 13,
+     "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -8241,7 +8277,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -8257,42 +8293,6 @@
      "goalsFor": 14,
      "goalsAgainst": 24,
      "goalDifference": -10
-    },
-    {
-     "position": 13,
-     "team": {
-      "id": 560,
-      "name": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 6,
-     "lost": 5,
-     "points": 15,
-     "goalsFor": 17,
-     "goalsAgainst": 22,
-     "goalDifference": -5
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 13,
-     "won": 4,
-     "draw": 3,
-     "lost": 6,
-     "points": 15,
-     "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
     },
     {
      "position": 15,
@@ -8357,14 +8357,14 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 6,
-     "lost": 6,
+     "lost": 7,
      "points": 12,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDifference": -7
+     "goalsFor": 19,
+     "goalsAgainst": 27,
+     "goalDifference": -8
     },
     {
      "position": 19,
