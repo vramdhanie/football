@@ -71,7 +71,7 @@
     "venue": "Estadio Santiago Bernabéu",
     "lastUpdated": "2022-02-19T08:59:31Z"
    },
-   "playedMatches": 15,
+   "playedMatches": 16,
    "goals": 14,
    "assists": 3,
    "penalties": 3
@@ -164,10 +164,10 @@
     "venue": "Estadio El Sadar",
     "lastUpdated": "2024-07-29T17:09:06Z"
    },
-   "playedMatches": 14,
-   "goals": 9,
+   "playedMatches": 15,
+   "goals": 10,
    "assists": null,
-   "penalties": 4
+   "penalties": 5
   },
   {
    "player": {
