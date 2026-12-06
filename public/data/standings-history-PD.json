@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-05T19:26:34.362Z",
+ "fetchedAt": "2026-12-06T04:05:04.498Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -5131,14 +5131,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -5221,17 +5221,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -5249,7 +5267,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -5267,7 +5285,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -5283,24 +5301,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -5383,14 +5383,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -5496,14 +5496,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -5586,17 +5586,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -5614,7 +5632,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -5632,7 +5650,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -5648,24 +5666,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -5748,14 +5748,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -5861,14 +5861,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -5951,17 +5951,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -5979,7 +5997,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -5997,7 +6015,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -6013,24 +6031,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -6113,14 +6113,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -6226,14 +6226,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -6316,17 +6316,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -6344,7 +6362,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -6362,7 +6380,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -6378,24 +6396,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -6478,14 +6478,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -6591,14 +6591,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -6681,17 +6681,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -6709,7 +6727,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -6727,7 +6745,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -6743,24 +6761,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -6843,14 +6843,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -6956,14 +6956,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -7046,17 +7046,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -7074,7 +7092,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -7092,7 +7110,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -7108,24 +7126,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -7208,14 +7208,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -7321,14 +7321,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -7411,17 +7411,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -7439,7 +7457,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -7457,7 +7475,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -7473,24 +7491,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -7573,14 +7573,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -7686,14 +7686,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 14,
-     "won": 13,
+     "playedGames": 15,
+     "won": 14,
      "draw": 0,
      "lost": 1,
-     "points": 39,
-     "goalsFor": 56,
-     "goalsAgainst": 16,
-     "goalDifference": 40
+     "points": 42,
+     "goalsFor": 60,
+     "goalsAgainst": 17,
+     "goalDifference": 43
     },
     {
      "position": 2,
@@ -7776,17 +7776,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 7,
      "draw": 1,
-     "lost": 6,
+     "lost": 7,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 27,
-     "goalDifference": -2
+     "goalsFor": 26,
+     "goalsAgainst": 30,
+     "goalDifference": -4
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -7804,7 +7822,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -7822,7 +7840,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -7838,24 +7856,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -7938,14 +7938,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
@@ -8051,14 +8051,14 @@
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png"
      },
-     "playedGames": 15,
-     "won": 14,
+     "playedGames": 16,
+     "won": 15,
      "draw": 0,
      "lost": 1,
-     "points": 42,
-     "goalsFor": 58,
-     "goalsAgainst": 17,
-     "goalDifference": 41
+     "points": 45,
+     "goalsFor": 62,
+     "goalsAgainst": 18,
+     "goalDifference": 44
     },
     {
      "position": 2,
@@ -8141,17 +8141,35 @@
       "tla": "RSO",
       "crest": "https://crests.football-data.org/92.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 7,
      "draw": 1,
-     "lost": 7,
+     "lost": 8,
      "points": 22,
-     "goalsFor": 25,
-     "goalsAgainst": 31,
-     "goalDifference": -6
+     "goalsFor": 26,
+     "goalsAgainst": 34,
+     "goalDifference": -8
     },
     {
      "position": 7,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "points": 21,
+     "goalsFor": 24,
+     "goalsAgainst": 20,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -8169,7 +8187,7 @@
      "goalDifference": 1
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -8187,7 +8205,7 @@
      "goalDifference": -11
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -8203,24 +8221,6 @@
      "goalsFor": 19,
      "goalsAgainst": 15,
      "goalDifference": 4
-    },
-    {
-     "position": 10,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 3,
-     "lost": 6,
-     "points": 18,
-     "goalsFor": 21,
-     "goalsAgainst": 19,
-     "goalDifference": 2
     },
     {
      "position": 11,
@@ -8303,14 +8303,14 @@
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 2,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "points": 13,
-     "goalsFor": 12,
-     "goalsAgainst": 14,
-     "goalDifference": -2
+     "goalsFor": 13,
+     "goalsAgainst": 18,
+     "goalDifference": -5
     },
     {
      "position": 16,
