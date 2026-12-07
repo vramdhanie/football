@@ -66,15 +66,15 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "form": null,
      "won": 11,
      "draw": 1,
-     "lost": 3,
+     "lost": 4,
      "points": 34,
-     "goalsFor": 30,
-     "goalsAgainst": 14,
-     "goalDifference": 16
+     "goalsFor": 35,
+     "goalsAgainst": 20,
+     "goalDifference": 15
     },
     {
      "position": 4,
@@ -85,15 +85,15 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "form": null,
-     "won": 8,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,

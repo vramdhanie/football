@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/c111.png"
  },
- "fetchedAt": "2026-12-06T19:26:01.687Z",
+ "fetchedAt": "2026-12-07T04:22:45.367Z",
  "latestMatchday": 14,
  "snapshots": [
   {
@@ -4820,14 +4820,14 @@
       "tla": "MIL",
       "crest": "https://crests.football-data.org/98.png"
      },
-     "playedGames": 13,
-     "won": 9,
+     "playedGames": 14,
+     "won": 10,
      "draw": 3,
      "lost": 1,
-     "points": 30,
-     "goalsFor": 29,
+     "points": 33,
+     "goalsFor": 30,
      "goalsAgainst": 14,
-     "goalDifference": 15
+     "goalDifference": 16
     },
     {
      "position": 5,
@@ -5090,14 +5090,14 @@
       "tla": "PAR",
       "crest": "https://crests.football-data.org/112.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "won": 2,
      "draw": 2,
-     "lost": 9,
+     "lost": 10,
      "points": 8,
      "goalsFor": 10,
-     "goalsAgainst": 25,
-     "goalDifference": -15
+     "goalsAgainst": 26,
+     "goalDifference": -16
     },
     {
      "position": 20,

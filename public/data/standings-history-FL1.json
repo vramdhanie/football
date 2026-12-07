@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/FL1.png"
  },
- "fetchedAt": "2026-12-06T19:26:16.071Z",
+ "fetchedAt": "2026-12-07T04:23:00.625Z",
  "latestMatchday": 13,
  "snapshots": [
   {
@@ -3981,6 +3981,24 @@
     {
      "position": 2,
      "team": {
+      "id": 516,
+      "name": "Olympique de Marseille",
+      "shortName": "Marseille",
+      "tla": "MAR",
+      "crest": "https://crests.football-data.org/516.png"
+     },
+     "playedGames": 13,
+     "won": 8,
+     "draw": 0,
+     "lost": 5,
+     "points": 24,
+     "goalsFor": 27,
+     "goalsAgainst": 17,
+     "goalDifference": 10
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 1045,
       "name": "Paris FC",
       "shortName": "Paris FC",
@@ -3997,7 +4015,7 @@
      "goalDifference": 10
     },
     {
-     "position": 3,
+     "position": 4,
      "team": {
       "id": 523,
       "name": "Olympique Lyonnais",
@@ -4015,7 +4033,7 @@
      "goalDifference": 6
     },
     {
-     "position": 4,
+     "position": 5,
      "team": {
       "id": 548,
       "name": "AS Monaco FC",
@@ -4033,7 +4051,7 @@
      "goalDifference": 5
     },
     {
-     "position": 5,
+     "position": 6,
      "team": {
       "id": 521,
       "name": "Lille OSC",
@@ -4049,24 +4067,6 @@
      "goalsFor": 16,
      "goalsAgainst": 11,
      "goalDifference": 5
-    },
-    {
-     "position": 6,
-     "team": {
-      "id": 516,
-      "name": "Olympique de Marseille",
-      "shortName": "Marseille",
-      "tla": "MAR",
-      "crest": "https://crests.football-data.org/516.png"
-     },
-     "playedGames": 12,
-     "won": 7,
-     "draw": 0,
-     "lost": 5,
-     "points": 21,
-     "goalsFor": 26,
-     "goalsAgainst": 17,
-     "goalDifference": 9
     },
     {
      "position": 7,
@@ -4095,14 +4095,14 @@
       "tla": "NIC",
       "crest": "https://crests.football-data.org/522.png"
      },
-     "playedGames": 12,
+     "playedGames": 13,
      "won": 6,
      "draw": 2,
-     "lost": 4,
+     "lost": 5,
      "points": 20,
      "goalsFor": 21,
-     "goalsAgainst": 16,
-     "goalDifference": 5
+     "goalsAgainst": 17,
+     "goalDifference": 4
     },
     {
      "position": 9,

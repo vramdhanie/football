@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-06T19:26:09.001Z",
+ "fetchedAt": "2026-12-07T04:22:53.005Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -5167,14 +5167,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -5185,14 +5185,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -5377,6 +5377,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -5393,24 +5411,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -5419,14 +5419,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -5532,14 +5532,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -5550,14 +5550,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -5742,6 +5742,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -5758,24 +5776,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -5784,14 +5784,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -5897,14 +5897,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -5915,14 +5915,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -6107,6 +6107,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -6123,24 +6141,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -6149,14 +6149,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -6262,14 +6262,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -6280,14 +6280,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -6472,6 +6472,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -6488,24 +6506,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -6514,14 +6514,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -6627,14 +6627,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -6645,14 +6645,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -6837,6 +6837,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -6853,24 +6871,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -6879,14 +6879,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -6992,14 +6992,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -7010,14 +7010,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -7202,6 +7202,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -7218,24 +7236,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -7244,14 +7244,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -7357,14 +7357,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -7375,14 +7375,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -7567,6 +7567,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -7583,24 +7601,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -7609,14 +7609,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -7722,14 +7722,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 11,
      "draw": 1,
-     "lost": 2,
+     "lost": 3,
      "points": 34,
-     "goalsFor": 29,
-     "goalsAgainst": 12,
-     "goalDifference": 17
+     "goalsFor": 34,
+     "goalsAgainst": 18,
+     "goalDifference": 16
     },
     {
      "position": 4,
@@ -7740,14 +7740,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -7932,6 +7932,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -7948,24 +7966,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -7974,14 +7974,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
@@ -8087,14 +8087,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
      "draw": 1,
-     "lost": 3,
+     "lost": 4,
      "points": 34,
-     "goalsFor": 30,
-     "goalsAgainst": 14,
-     "goalDifference": 16
+     "goalsFor": 35,
+     "goalsAgainst": 20,
+     "goalDifference": 15
     },
     {
      "position": 4,
@@ -8105,14 +8105,14 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 14,
-     "won": 8,
+     "playedGames": 15,
+     "won": 9,
      "draw": 3,
      "lost": 3,
-     "points": 27,
-     "goalsFor": 21,
-     "goalsAgainst": 17,
-     "goalDifference": 4
+     "points": 30,
+     "goalsFor": 27,
+     "goalsAgainst": 22,
+     "goalDifference": 5
     },
     {
      "position": 5,
@@ -8297,6 +8297,24 @@
     {
      "position": 15,
      "team": {
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     "playedGames": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "points": 16,
+     "goalsFor": 13,
+     "goalsAgainst": 21,
+     "goalDifference": -8
+    },
+    {
+     "position": 16,
+     "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -8313,24 +8331,6 @@
      "goalDifference": -5
     },
     {
-     "position": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png"
-     },
-     "playedGames": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "points": 13,
-     "goalsFor": 10,
-     "goalsAgainst": 21,
-     "goalDifference": -11
-    },
-    {
      "position": 17,
      "team": {
       "id": 82,
@@ -8339,14 +8339,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 3,
      "draw": 4,
-     "lost": 7,
+     "lost": 8,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 21,
-     "goalDifference": -13
+     "goalsAgainst": 24,
+     "goalDifference": -16
     },
     {
      "position": 18,
