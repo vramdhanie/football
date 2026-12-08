@@ -220,11 +220,18 @@
    "nationality": "France"
   },
   {
-   "id": 302254,
-   "name": "David Podar-Stiube",
-   "position": null,
-   "dateOfBirth": "2010-05-31",
-   "nationality": "Italy"
+   "id": 267853,
+   "name": "Tim Binder",
+   "position": "Offence",
+   "dateOfBirth": "2007-01-30",
+   "nationality": "Germany"
+  },
+  {
+   "id": 285066,
+   "name": "Noah Codjo-Evora",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-16",
+   "nationality": "France"
   }
  ],
  "staff": [],

@@ -218,12 +218,21 @@
    "photo": null
   },
   {
-   "id": 302254,
-   "name": "David Podar-Stiube",
-   "position": null,
+   "id": 267853,
+   "name": "Tim Binder",
+   "position": "Offence",
    "number": null,
-   "age": 16,
-   "nationality": "Italy",
+   "age": 19,
+   "nationality": "Germany",
+   "photo": null
+  },
+  {
+   "id": 285066,
+   "name": "Noah Codjo-Evora",
+   "position": "Offence",
+   "number": null,
+   "age": 19,
+   "nationality": "France",
    "photo": null
   }
  ]

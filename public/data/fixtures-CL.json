@@ -6,7 +6,7 @@
   "type": "CUP",
   "emblem": "https://crests.football-data.org/CL.png"
  },
- "fetchedAt": "2026-12-08T00:38:50.604Z",
+ "fetchedAt": "2026-12-08T22:30:54.138Z",
  "matches": [
   {
    "area": {
@@ -31,11 +31,11 @@
    },
    "id": 575413,
    "utcDate": "2026-12-08T17:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T19:46:50Z",
    "homeTeam": {
     "id": 94,
     "name": "Villarreal CF",
@@ -51,21 +51,28 @@
     "crest": "https://crests.football-data.org/10233.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 15680,
+     "name": "Irfan Peljto",
+     "type": "REFEREE",
+     "nationality": "Bosnia and Herzegovina"
+    }
+   ]
   },
   {
    "area": {
@@ -90,11 +97,11 @@
    },
    "id": 575414,
    "utcDate": "2026-12-08T17:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T19:54:07Z",
    "homeTeam": {
     "id": 5720,
     "name": "Viking FK",
@@ -110,21 +117,28 @@
     "crest": "https://crests.football-data.org/675.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 57878,
+     "name": "Andrea Colombo",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
@@ -149,11 +163,11 @@
    },
    "id": 575415,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T21:57:31Z",
    "homeTeam": {
     "id": 81,
     "name": "FC Barcelona",
@@ -169,21 +183,28 @@
     "crest": "https://crests.football-data.org/65.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 9374,
+     "name": "Clément Turpin",
+     "type": "REFEREE",
+     "nationality": "France"
+    }
+   ]
   },
   {
    "area": {
@@ -208,11 +229,11 @@
    },
    "id": 575416,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T21:58:03Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -228,21 +249,28 @@
     "crest": "https://crests.football-data.org/524.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 206208,
+     "name": "Alejandro Hernández Hernández",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {
@@ -267,11 +295,11 @@
    },
    "id": 575417,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T21:58:35Z",
    "homeTeam": {
     "id": 5,
     "name": "FC Bayern München",
@@ -287,21 +315,28 @@
     "crest": "https://crests.football-data.org/930.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 5
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 3
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 216862,
+     "name": "Goga Kikacheishvili",
+     "type": "REFEREE",
+     "nationality": "Georgia"
+    }
+   ]
   },
   {
    "area": {
@@ -326,11 +361,11 @@
    },
    "id": 575418,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T21:59:07Z",
    "homeTeam": {
     "id": 113,
     "name": "SSC Napoli",
@@ -346,21 +381,28 @@
     "crest": "https://crests.football-data.org/851.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 43878,
+     "name": "Felix Zwayer",
+     "type": "REFEREE",
+     "nationality": "Germany"
+    }
+   ]
   },
   {
    "area": {
@@ -385,11 +427,11 @@
    },
    "id": 575419,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T21:59:39Z",
    "homeTeam": {
     "id": 100,
     "name": "AS Roma",
@@ -405,21 +447,28 @@
     "crest": "https://crests.football-data.org/498.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 37278,
+     "name": "István Kovács",
+     "type": "REFEREE",
+     "nationality": "Romania"
+    }
+   ]
   },
   {
    "area": {
@@ -444,11 +493,11 @@
    },
    "id": 575420,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T21:57:31Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -464,21 +513,28 @@
     "crest": "https://crests.football-data.org/721.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11029,
+     "name": "Davide Massa",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
@@ -503,11 +559,11 @@
    },
    "id": 575421,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T22:09:15Z",
    "homeTeam": {
     "id": 1899,
     "name": "PAE AEK",
@@ -523,21 +579,28 @@
     "crest": "https://crests.football-data.org/610.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 3
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 31823,
+     "name": "Sandro Schärer",
+     "type": "REFEREE",
+     "nationality": "Switzerland"
+    }
+   ]
   },
   {
    "area": {
@@ -566,7 +629,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 90,
     "name": "Real Betis Balompié",
@@ -625,7 +688,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 7509,
     "name": "ŠK Slovan Bratislava",
@@ -684,7 +747,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -743,7 +806,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 4,
     "name": "Borussia Dortmund",
@@ -802,7 +865,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 674,
     "name": "PSV",
@@ -861,7 +924,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -920,7 +983,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 546,
     "name": "Racing Club de Lens",
@@ -979,7 +1042,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 2016,
     "name": "LASK Linz",
@@ -1038,7 +1101,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-07T00:20:31Z",
+   "lastUpdated": "2026-12-08T00:20:29Z",
    "homeTeam": {
     "id": 10,
     "name": "VfB Stuttgart",

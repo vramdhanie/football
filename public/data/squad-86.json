@@ -173,15 +173,6 @@
    "photo": null
   },
   {
-   "id": 289908,
-   "name": "Jorge Cestero",
-   "position": "Midfield",
-   "number": null,
-   "age": 20,
-   "nationality": "Spain",
-   "photo": null
-  },
-  {
    "id": 1324,
    "name": "Rodrygo",
    "position": "Offence",
@@ -242,15 +233,6 @@
    "number": null,
    "age": 20,
    "nationality": "Ivory Coast",
-   "photo": null
-  },
-  {
-   "id": 302640,
-   "name": "Ilya Voloshyn",
-   "position": null,
-   "number": null,
-   "age": 19,
-   "nationality": "Ukraine",
    "photo": null
   }
  ]
