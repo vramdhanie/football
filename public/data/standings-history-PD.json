@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-09T07:46:55.663Z",
+ "fetchedAt": "2026-12-10T01:37:33.586Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -2678,6 +2678,24 @@
     {
      "position": 7,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 8,
+     "won": 3,
+     "draw": 2,
+     "lost": 3,
+     "points": 11,
+     "goalsFor": 13,
+     "goalsAgainst": 9,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 263,
       "name": "Deportivo Alavés",
       "shortName": "Alavés",
@@ -2694,7 +2712,7 @@
      "goalDifference": 4
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -2712,7 +2730,7 @@
      "goalDifference": 1
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 88,
       "name": "Levante UD",
@@ -2730,7 +2748,7 @@
      "goalDifference": -2
     },
     {
-     "position": 10,
+     "position": 11,
      "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
@@ -2748,7 +2766,7 @@
      "goalDifference": 2
     },
     {
-     "position": 11,
+     "position": 12,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -2766,7 +2784,7 @@
      "goalDifference": 0
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
@@ -2784,43 +2802,7 @@
      "goalDifference": 0
     },
     {
-     "position": 13,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 7,
-     "won": 2,
-     "draw": 2,
-     "lost": 3,
-     "points": 8,
-     "goalsFor": 8,
-     "goalsAgainst": 9,
-     "goalDifference": -1
-    },
-    {
      "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 7,
-     "won": 2,
-     "draw": 2,
-     "lost": 3,
-     "points": 8,
-     "goalsFor": 11,
-     "goalsAgainst": 16,
-     "goalDifference": -5
-    },
-    {
-     "position": 15,
      "team": {
       "id": 82,
       "name": "Getafe CF",
@@ -2838,7 +2820,7 @@
      "goalDifference": -6
     },
     {
-     "position": 16,
+     "position": 15,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -2853,6 +2835,24 @@
      "points": 8,
      "goalsFor": 13,
      "goalsAgainst": 23,
+     "goalDifference": -10
+    },
+    {
+     "position": 16,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 8,
+     "won": 2,
+     "draw": 2,
+     "lost": 4,
+     "points": 8,
+     "goalsFor": 11,
+     "goalsAgainst": 21,
      "goalDifference": -10
     },
     {
@@ -3043,6 +3043,24 @@
     {
      "position": 7,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 9,
+     "won": 3,
+     "draw": 3,
+     "lost": 3,
+     "points": 12,
+     "goalsFor": 13,
+     "goalsAgainst": 9,
+     "goalDifference": 4
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 263,
       "name": "Deportivo Alavés",
       "shortName": "Alavés",
@@ -3059,7 +3077,7 @@
      "goalDifference": 3
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
@@ -3077,7 +3095,7 @@
      "goalDifference": 3
     },
     {
-     "position": 9,
+     "position": 10,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -3095,7 +3113,7 @@
      "goalDifference": 1
     },
     {
-     "position": 10,
+     "position": 11,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -3113,7 +3131,7 @@
      "goalDifference": -8
     },
     {
-     "position": 11,
+     "position": 12,
      "team": {
       "id": 88,
       "name": "Levante UD",
@@ -3131,7 +3149,7 @@
      "goalDifference": -2
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -3149,43 +3167,7 @@
      "goalDifference": 0
     },
     {
-     "position": 13,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 8,
-     "won": 2,
-     "draw": 3,
-     "lost": 3,
-     "points": 9,
-     "goalsFor": 8,
-     "goalsAgainst": 9,
-     "goalDifference": -1
-    },
-    {
      "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 8,
-     "won": 2,
-     "draw": 3,
-     "lost": 3,
-     "points": 9,
-     "goalsFor": 12,
-     "goalsAgainst": 17,
-     "goalDifference": -5
-    },
-    {
-     "position": 15,
      "team": {
       "id": 82,
       "name": "Getafe CF",
@@ -3201,6 +3183,24 @@
      "goalsFor": 5,
      "goalsAgainst": 11,
      "goalDifference": -6
+    },
+    {
+     "position": 15,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 9,
+     "won": 2,
+     "draw": 3,
+     "lost": 4,
+     "points": 9,
+     "goalsFor": 12,
+     "goalsAgainst": 22,
+     "goalDifference": -10
     },
     {
      "position": 16,
@@ -3408,6 +3408,24 @@
     {
      "position": 7,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 10,
+     "won": 4,
+     "draw": 3,
+     "lost": 3,
+     "points": 15,
+     "goalsFor": 17,
+     "goalsAgainst": 9,
+     "goalDifference": 8
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 263,
       "name": "Deportivo Alavés",
       "shortName": "Alavés",
@@ -3421,24 +3439,6 @@
      "points": 12,
      "goalsFor": 14,
      "goalsAgainst": 11,
-     "goalDifference": 3
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 9,
-     "won": 3,
-     "draw": 3,
-     "lost": 3,
-     "points": 12,
-     "goalsFor": 12,
-     "goalsAgainst": 9,
      "goalDifference": 3
     },
     {
@@ -3570,24 +3570,6 @@
     {
      "position": 16,
      "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 9,
-     "won": 2,
-     "draw": 3,
-     "lost": 4,
-     "points": 9,
-     "goalsFor": 12,
-     "goalsAgainst": 20,
-     "goalDifference": -8
-    },
-    {
-     "position": 17,
-     "team": {
       "id": 82,
       "name": "Getafe CF",
       "shortName": "Getafe",
@@ -3602,6 +3584,24 @@
      "goalsFor": 5,
      "goalsAgainst": 15,
      "goalDifference": -10
+    },
+    {
+     "position": 17,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 10,
+     "won": 2,
+     "draw": 3,
+     "lost": 5,
+     "points": 9,
+     "goalsFor": 12,
+     "goalsAgainst": 25,
+     "goalDifference": -13
     },
     {
      "position": 18,
@@ -3755,6 +3755,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 11,
+     "won": 5,
+     "draw": 3,
+     "lost": 3,
+     "points": 18,
+     "goalsFor": 19,
+     "goalsAgainst": 10,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC",
@@ -3769,24 +3787,6 @@
      "goalsFor": 17,
      "goalsAgainst": 19,
      "goalDifference": -2
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 10,
-     "won": 4,
-     "draw": 3,
-     "lost": 3,
-     "points": 15,
-     "goalsFor": 14,
-     "goalsAgainst": 10,
-     "goalDifference": 4
     },
     {
      "position": 8,
@@ -3863,24 +3863,6 @@
     {
      "position": 12,
      "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 10,
-     "won": 3,
-     "draw": 3,
-     "lost": 4,
-     "points": 12,
-     "goalsFor": 15,
-     "goalsAgainst": 20,
-     "goalDifference": -5
-    },
-    {
-     "position": 13,
-     "team": {
       "id": 82,
       "name": "Getafe CF",
       "shortName": "Getafe",
@@ -3895,6 +3877,24 @@
      "goalsFor": 8,
      "goalsAgainst": 16,
      "goalDifference": -8
+    },
+    {
+     "position": 13,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 11,
+     "won": 3,
+     "draw": 3,
+     "lost": 5,
+     "points": 12,
+     "goalsFor": 15,
+     "goalsAgainst": 25,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -4120,6 +4120,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 12,
+     "won": 5,
+     "draw": 4,
+     "lost": 3,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 11,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC",
@@ -4134,24 +4152,6 @@
      "goalsFor": 17,
      "goalsAgainst": 19,
      "goalDifference": -2
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 11,
-     "won": 4,
-     "draw": 4,
-     "lost": 3,
-     "points": 16,
-     "goalsFor": 15,
-     "goalsAgainst": 11,
-     "goalDifference": 4
     },
     {
      "position": 8,
@@ -4264,24 +4264,6 @@
     {
      "position": 14,
      "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 11,
-     "won": 3,
-     "draw": 3,
-     "lost": 5,
-     "points": 12,
-     "goalsFor": 15,
-     "goalsAgainst": 21,
-     "goalDifference": -6
-    },
-    {
-     "position": 15,
-     "team": {
       "id": 82,
       "name": "Getafe CF",
       "shortName": "Getafe",
@@ -4296,6 +4278,24 @@
      "goalsFor": 8,
      "goalsAgainst": 18,
      "goalDifference": -10
+    },
+    {
+     "position": 15,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 12,
+     "won": 3,
+     "draw": 3,
+     "lost": 6,
+     "points": 12,
+     "goalsFor": 15,
+     "goalsAgainst": 26,
+     "goalDifference": -11
     },
     {
      "position": 16,
@@ -4485,6 +4485,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 13,
+     "won": 5,
+     "draw": 4,
+     "lost": 4,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 12,
+     "goalDifference": 8
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC",
@@ -4501,7 +4519,7 @@
      "goalDifference": -2
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -4517,24 +4535,6 @@
      "goalsFor": 20,
      "goalsAgainst": 32,
      "goalDifference": -12
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 12,
-     "won": 4,
-     "draw": 4,
-     "lost": 4,
-     "points": 16,
-     "goalsFor": 15,
-     "goalsAgainst": 12,
-     "goalDifference": 3
     },
     {
      "position": 9,
@@ -4665,24 +4665,6 @@
     {
      "position": 16,
      "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 12,
-     "won": 3,
-     "draw": 3,
-     "lost": 6,
-     "points": 12,
-     "goalsFor": 15,
-     "goalsAgainst": 22,
-     "goalDifference": -7
-    },
-    {
-     "position": 17,
-     "team": {
       "id": 95,
       "name": "Valencia CF",
       "shortName": "Valencia",
@@ -4697,6 +4679,24 @@
      "goalsFor": 9,
      "goalsAgainst": 20,
      "goalDifference": -11
+    },
+    {
+     "position": 17,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 13,
+     "won": 3,
+     "draw": 3,
+     "lost": 7,
+     "points": 12,
+     "goalsFor": 15,
+     "goalsAgainst": 27,
+     "goalDifference": -12
     },
     {
      "position": 18,
@@ -4832,6 +4832,24 @@
     {
      "position": 5,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 14,
+     "won": 6,
+     "draw": 4,
+     "lost": 4,
+     "points": 22,
+     "goalsFor": 24,
+     "goalsAgainst": 15,
+     "goalDifference": 9
+    },
+    {
+     "position": 6,
+     "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC",
@@ -4848,7 +4866,7 @@
      "goalDifference": 0
     },
     {
-     "position": 6,
+     "position": 7,
      "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
@@ -4866,7 +4884,7 @@
      "goalDifference": -2
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -4882,24 +4900,6 @@
      "goalsFor": 23,
      "goalsAgainst": 33,
      "goalDifference": -10
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 13,
-     "won": 5,
-     "draw": 4,
-     "lost": 4,
-     "points": 19,
-     "goalsFor": 19,
-     "goalsAgainst": 15,
-     "goalDifference": 4
     },
     {
      "position": 9,
@@ -5000,14 +5000,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 13,
+     "playedGames": 14,
      "won": 4,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 15,
      "goalsFor": 16,
-     "goalsAgainst": 22,
-     "goalDifference": -6
+     "goalsAgainst": 27,
+     "goalDifference": -11
     },
     {
      "position": 15,
@@ -5215,6 +5215,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -5231,7 +5249,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -5246,24 +5264,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -5347,14 +5347,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -5580,6 +5580,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -5596,7 +5614,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -5611,24 +5629,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -5712,14 +5712,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -5945,6 +5945,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -5961,7 +5979,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -5976,24 +5994,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -6077,14 +6077,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -6310,6 +6310,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -6326,7 +6344,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -6341,24 +6359,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -6442,14 +6442,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -6675,6 +6675,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -6691,7 +6709,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -6706,24 +6724,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -6807,14 +6807,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -7040,6 +7040,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -7056,7 +7074,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -7071,24 +7089,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -7172,14 +7172,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -7405,6 +7405,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -7421,7 +7439,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -7436,24 +7454,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -7537,14 +7537,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -7770,6 +7770,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -7786,7 +7804,7 @@
      "goalDifference": -4
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -7801,24 +7819,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -7902,14 +7902,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
@@ -8135,6 +8135,24 @@
     {
      "position": 6,
      "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "points": 23,
+     "goalsFor": 25,
+     "goalsAgainst": 16,
+     "goalDifference": 9
+    },
+    {
+     "position": 7,
+     "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -8151,7 +8169,7 @@
      "goalDifference": -8
     },
     {
-     "position": 7,
+     "position": 8,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -8166,24 +8184,6 @@
      "points": 21,
      "goalsFor": 24,
      "goalsAgainst": 20,
-     "goalDifference": 4
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "points": 20,
-     "goalsFor": 20,
-     "goalsAgainst": 16,
      "goalDifference": 4
     },
     {
@@ -8267,14 +8267,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "points": 18,
      "goalsFor": 18,
-     "goalsAgainst": 23,
-     "goalDifference": -5
+     "goalsAgainst": 28,
+     "goalDifference": -10
     },
     {
      "position": 14,
