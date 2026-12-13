@@ -6,7 +6,7 @@
   "type": "CUP",
   "emblem": "https://crests.football-data.org/CL.png"
  },
- "fetchedAt": "2026-12-12T04:23:18.601Z",
+ "fetchedAt": "2026-12-13T03:04:19.173Z",
  "matches": [
   {
    "area": {
@@ -26,7 +26,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575413,
@@ -35,7 +35,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 94,
     "name": "Villarreal CF",
@@ -92,7 +92,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575414,
@@ -101,7 +101,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 5720,
     "name": "Viking FK",
@@ -158,7 +158,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575415,
@@ -167,7 +167,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 81,
     "name": "FC Barcelona",
@@ -224,7 +224,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575416,
@@ -233,7 +233,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -290,7 +290,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575417,
@@ -299,7 +299,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 5,
     "name": "FC Bayern München",
@@ -356,7 +356,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575418,
@@ -365,7 +365,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 113,
     "name": "SSC Napoli",
@@ -422,7 +422,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575419,
@@ -431,7 +431,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 100,
     "name": "AS Roma",
@@ -488,7 +488,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575420,
@@ -497,7 +497,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -554,7 +554,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575421,
@@ -563,7 +563,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 1899,
     "name": "PAE AEK",
@@ -620,7 +620,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575422,
@@ -629,7 +629,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 90,
     "name": "Real Betis Balompié",
@@ -686,7 +686,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575423,
@@ -695,7 +695,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 7509,
     "name": "ŠK Slovan Bratislava",
@@ -752,7 +752,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575280,
@@ -761,7 +761,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -818,7 +818,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575286,
@@ -827,7 +827,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 4,
     "name": "Borussia Dortmund",
@@ -884,7 +884,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575290,
@@ -893,7 +893,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 674,
     "name": "PSV",
@@ -950,7 +950,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575295,
@@ -959,7 +959,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -1016,7 +1016,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575315,
@@ -1025,7 +1025,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 546,
     "name": "Racing Club de Lens",
@@ -1082,7 +1082,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575317,
@@ -1091,7 +1091,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 2016,
     "name": "LASK Linz",
@@ -1148,7 +1148,7 @@
     "id": 2557,
     "startDate": "2026-09-08",
     "endDate": "2027-01-27",
-    "currentMatchday": 6,
+    "currentMatchday": 7,
     "winner": null
    },
    "id": 575322,
@@ -1157,7 +1157,7 @@
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
-   "lastUpdated": "2026-12-10T00:20:30Z",
+   "lastUpdated": "2026-12-13T00:20:32Z",
    "homeTeam": {
     "id": 10,
     "name": "VfB Stuttgart",

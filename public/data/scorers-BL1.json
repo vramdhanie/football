@@ -78,6 +78,37 @@
   },
   {
    "player": {
+    "id": 192207,
+    "name": "Younes Ebnoutalib",
+    "firstName": "Younes",
+    "lastName": "Ebnoutalib",
+    "dateOfBirth": "2003-09-13",
+    "nationality": "Germany",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2023-05-01T19:39:32Z"
+   },
+   "team": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "tla": "SGE",
+    "crest": "https://crests.football-data.org/19.png",
+    "address": "Mörfelder Landstraße 362 Frankfurt am Main 60528",
+    "website": "http://www.eintracht.de",
+    "founded": 1899,
+    "clubColors": "Red / Black",
+    "venue": "Deutsche Bank Park",
+    "lastUpdated": "2024-07-29T17:13:52Z"
+   },
+   "playedMatches": 13,
+   "goals": 8,
+   "assists": 2,
+   "penalties": null
+  },
+  {
+   "player": {
     "id": 45593,
     "name": "Phillip Tietz",
     "firstName": "Phillip",
@@ -140,37 +171,6 @@
   },
   {
    "player": {
-    "id": 192207,
-    "name": "Younes Ebnoutalib",
-    "firstName": "Younes",
-    "lastName": "Ebnoutalib",
-    "dateOfBirth": "2003-09-13",
-    "nationality": "Germany",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2023-05-01T19:39:32Z"
-   },
-   "team": {
-    "id": 19,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt",
-    "tla": "SGE",
-    "crest": "https://crests.football-data.org/19.png",
-    "address": "Mörfelder Landstraße 362 Frankfurt am Main 60528",
-    "website": "http://www.eintracht.de",
-    "founded": 1899,
-    "clubColors": "Red / Black",
-    "venue": "Deutsche Bank Park",
-    "lastUpdated": "2024-07-29T17:13:52Z"
-   },
-   "playedMatches": 12,
-   "goals": 7,
-   "assists": 2,
-   "penalties": null
-  },
-  {
-   "player": {
     "id": 6661,
     "name": "Michael Gregoritsch",
     "firstName": "Michael",
@@ -195,9 +195,71 @@
     "venue": "WWK Arena",
     "lastUpdated": "2023-02-28T07:59:40Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 7,
    "assists": null,
+   "penalties": 1
+  },
+  {
+   "player": {
+    "id": 101074,
+    "name": "Felix Kalu Nmecha",
+    "firstName": "Felix",
+    "lastName": "Nmecha",
+    "dateOfBirth": "2000-10-10",
+    "nationality": "Germany",
+    "section": "Midfield",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-06-01T11:16:31Z"
+   },
+   "team": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "tla": "BVB",
+    "crest": "https://crests.football-data.org/4.png",
+    "address": "Rheinlanddamm 207-209 Dortmund 44137",
+    "website": "http://www.bvb.de",
+    "founded": 1909,
+    "clubColors": "Black / Yellow",
+    "venue": "Signal Iduna Park",
+    "lastUpdated": "2022-02-25T16:50:16Z"
+   },
+   "playedMatches": 13,
+   "goals": 7,
+   "assists": null,
+   "penalties": null
+  },
+  {
+   "player": {
+    "id": 247659,
+    "name": "Said El Mala",
+    "firstName": "Saïd",
+    "lastName": "El Mala",
+    "dateOfBirth": "2006-08-26",
+    "nationality": "Germany",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-03-31T09:41:39Z"
+   },
+   "team": {
+    "id": 1,
+    "name": "1. FC Köln",
+    "shortName": "1. FC Köln",
+    "tla": "KOE",
+    "crest": "https://crests.football-data.org/1.png",
+    "address": "Franz-Kremer-Allee 1 Köln 50937",
+    "website": "http://www.fc-koeln.de",
+    "founded": 1948,
+    "clubColors": "Red / White",
+    "venue": "RheinEnergieSTADION",
+    "lastUpdated": "2022-02-25T16:49:46Z"
+   },
+   "playedMatches": 12,
+   "goals": 6,
+   "assists": 4,
    "penalties": 1
   },
   {
@@ -257,72 +319,10 @@
     "venue": "Deutsche Bank Park",
     "lastUpdated": "2024-07-29T17:13:52Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 6,
    "assists": 2,
    "penalties": null
-  },
-  {
-   "player": {
-    "id": 101074,
-    "name": "Felix Kalu Nmecha",
-    "firstName": "Felix",
-    "lastName": "Nmecha",
-    "dateOfBirth": "2000-10-10",
-    "nationality": "Germany",
-    "section": "Midfield",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:31Z"
-   },
-   "team": {
-    "id": 4,
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund",
-    "tla": "BVB",
-    "crest": "https://crests.football-data.org/4.png",
-    "address": "Rheinlanddamm 207-209 Dortmund 44137",
-    "website": "http://www.bvb.de",
-    "founded": 1909,
-    "clubColors": "Black / Yellow",
-    "venue": "Signal Iduna Park",
-    "lastUpdated": "2022-02-25T16:50:16Z"
-   },
-   "playedMatches": 12,
-   "goals": 6,
-   "assists": null,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 8484,
-    "name": "Christopher Nkunku",
-    "firstName": "Christopher",
-    "lastName": "Nkunku",
-    "dateOfBirth": "1997-11-14",
-    "nationality": "France",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-08-19T06:54:15Z"
-   },
-   "team": {
-    "id": 721,
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig",
-    "tla": "RBL",
-    "crest": "https://crests.football-data.org/721.png",
-    "address": "Neumarkt 29-33 Leipzig 04109",
-    "website": "http://www.dierotenbullen.com",
-    "founded": 2009,
-    "clubColors": "White / Red",
-    "venue": "Red Bull Arena",
-    "lastUpdated": "2022-02-19T09:03:00Z"
-   },
-   "playedMatches": 11,
-   "goals": 6,
-   "assists": 3,
-   "penalties": 1
   }
  ]
 }
