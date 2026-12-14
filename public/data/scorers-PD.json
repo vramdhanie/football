@@ -71,10 +71,10 @@
     "venue": "Estadio Santiago Bernabéu",
     "lastUpdated": "2022-02-19T08:59:31Z"
    },
-   "playedMatches": 16,
-   "goals": 14,
+   "playedMatches": 17,
+   "goals": 15,
    "assists": 3,
-   "penalties": 3
+   "penalties": 4
   },
   {
    "player": {
@@ -195,7 +195,7 @@
     "venue": "Estadio El Sadar",
     "lastUpdated": "2024-07-29T17:09:06Z"
    },
-   "playedMatches": 15,
+   "playedMatches": 16,
    "goals": 10,
    "assists": null,
    "penalties": 5
@@ -233,6 +233,37 @@
   },
   {
    "player": {
+    "id": 16739,
+    "name": "Alejandro Grimaldo",
+    "firstName": "",
+    "lastName": "Álex Grimaldo",
+    "dateOfBirth": "1995-09-20",
+    "nationality": "Spain",
+    "section": "Defence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-06-01T11:16:30Z"
+   },
+   "team": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti",
+    "tla": "ATL",
+    "crest": "https://crests.football-data.org/78.png",
+    "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
+    "website": "http://www.clubatleticodemadrid.com",
+    "founded": 1903,
+    "clubColors": "Red / White / Blue",
+    "venue": "Estadio Wanda Metropolitano",
+    "lastUpdated": "2026-07-04T11:58:34Z"
+   },
+   "playedMatches": 17,
+   "goals": 8,
+   "assists": 2,
+   "penalties": 5
+  },
+  {
+   "player": {
     "id": 7801,
     "name": "Pierre-Emerick Aubameyang",
     "firstName": "Pierre-Emerick",
@@ -257,7 +288,7 @@
     "venue": "Estadio Abanca-Riazor",
     "lastUpdated": "2024-07-29T17:11:14Z"
    },
-   "playedMatches": 12,
+   "playedMatches": 13,
    "goals": 7,
    "assists": 2,
    "penalties": null
@@ -291,37 +322,6 @@
    "playedMatches": 16,
    "goals": 7,
    "assists": 4,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 115175,
-    "name": "Sergio Camello",
-    "firstName": "",
-    "lastName": "Sergio Camello",
-    "dateOfBirth": "2001-02-10",
-    "nationality": "Spain",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-08-09T17:00:05Z"
-   },
-   "team": {
-    "id": 87,
-    "name": "Rayo Vallecano de Madrid",
-    "shortName": "Rayo Vallecano",
-    "tla": "RAY",
-    "crest": "https://crests.football-data.org/87.png",
-    "address": "Calle del Payaso Fofó, s/n Madrid 28018",
-    "website": "http://www.rayovallecano.es",
-    "founded": 1924,
-    "clubColors": "White / Red",
-    "venue": "Estadio del Rayo Vallecano",
-    "lastUpdated": "2024-07-29T17:10:35Z"
-   },
-   "playedMatches": 15,
-   "goals": 7,
-   "assists": 2,
    "penalties": null
   }
  ]

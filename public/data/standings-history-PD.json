@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-13T03:04:04.502Z",
+ "fetchedAt": "2026-12-14T02:34:37.113Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -5514,14 +5514,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -5532,13 +5532,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -5580,6 +5580,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -5594,42 +5630,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -5670,38 +5670,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -5748,13 +5748,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -5802,14 +5802,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -5879,14 +5879,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -5897,13 +5897,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -5945,6 +5945,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -5959,42 +5995,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -6035,38 +6035,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -6113,13 +6113,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -6167,14 +6167,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -6244,14 +6244,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -6262,13 +6262,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -6310,6 +6310,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -6324,42 +6360,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -6400,38 +6400,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -6478,13 +6478,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -6532,14 +6532,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -6609,14 +6609,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -6627,13 +6627,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -6675,6 +6675,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -6689,42 +6725,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -6765,38 +6765,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -6843,13 +6843,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -6897,14 +6897,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -6974,14 +6974,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -6992,13 +6992,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -7040,6 +7040,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -7054,42 +7090,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -7130,38 +7130,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -7208,13 +7208,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -7262,14 +7262,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -7339,14 +7339,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -7357,13 +7357,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -7405,6 +7405,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -7419,42 +7455,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -7495,38 +7495,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -7573,13 +7573,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -7627,14 +7627,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -7704,14 +7704,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 15,
-     "won": 11,
+     "playedGames": 16,
+     "won": 12,
      "draw": 1,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 35,
+     "points": 37,
+     "goalsFor": 40,
      "goalsAgainst": 14,
-     "goalDifference": 21
+     "goalDifference": 26
     },
     {
      "position": 3,
@@ -7722,13 +7722,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 3,
-     "points": 34,
-     "goalsFor": 34,
-     "goalsAgainst": 18,
+     "points": 35,
+     "goalsFor": 36,
+     "goalsAgainst": 20,
      "goalDifference": 16
     },
     {
@@ -7770,6 +7770,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 16,
+     "won": 8,
+     "draw": 1,
+     "lost": 7,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 30,
+     "goalDifference": -2
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -7784,42 +7820,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 15,
-     "won": 7,
-     "draw": 1,
-     "lost": 7,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 30,
-     "goalDifference": -4
     },
     {
      "position": 9,
@@ -7860,38 +7860,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -7938,13 +7938,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -7992,14 +7992,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,
@@ -8069,14 +8069,14 @@
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png"
      },
-     "playedGames": 16,
-     "won": 12,
+     "playedGames": 17,
+     "won": 13,
      "draw": 1,
      "lost": 3,
-     "points": 37,
-     "goalsFor": 39,
+     "points": 40,
+     "goalsFor": 44,
      "goalsAgainst": 14,
-     "goalDifference": 25
+     "goalDifference": 30
     },
     {
      "position": 3,
@@ -8087,13 +8087,13 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 11,
-     "draw": 1,
+     "draw": 2,
      "lost": 4,
-     "points": 34,
-     "goalsFor": 35,
-     "goalsAgainst": 20,
+     "points": 35,
+     "goalsFor": 37,
+     "goalsAgainst": 22,
      "goalDifference": 15
     },
     {
@@ -8135,6 +8135,42 @@
     {
      "position": 6,
      "team": {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     "playedGames": 17,
+     "won": 8,
+     "draw": 1,
+     "lost": 8,
+     "points": 25,
+     "goalsFor": 28,
+     "goalsAgainst": 34,
+     "goalDifference": -6
+    },
+    {
+     "position": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     "playedGames": 16,
+     "won": 6,
+     "draw": 6,
+     "lost": 4,
+     "points": 24,
+     "goalsFor": 26,
+     "goalsAgainst": 17,
+     "goalDifference": 9
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal",
@@ -8149,42 +8185,6 @@
      "goalsFor": 26,
      "goalsAgainst": 20,
      "goalDifference": 6
-    },
-    {
-     "position": 7,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png"
-     },
-     "playedGames": 15,
-     "won": 6,
-     "draw": 5,
-     "lost": 4,
-     "points": 23,
-     "goalsFor": 25,
-     "goalsAgainst": 16,
-     "goalDifference": 9
-    },
-    {
-     "position": 8,
-     "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "tla": "RSO",
-      "crest": "https://crests.football-data.org/92.png"
-     },
-     "playedGames": 16,
-     "won": 7,
-     "draw": 1,
-     "lost": 8,
-     "points": 22,
-     "goalsFor": 26,
-     "goalsAgainst": 34,
-     "goalDifference": -8
     },
     {
      "position": 9,
@@ -8225,38 +8225,38 @@
     {
      "position": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png"
-     },
-     "playedGames": 15,
-     "won": 5,
-     "draw": 4,
-     "lost": 6,
-     "points": 19,
-     "goalsFor": 16,
-     "goalsAgainst": 24,
-     "goalDifference": -8
-    },
-    {
-     "position": 12,
-     "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
       "tla": "DEP",
       "crest": "https://crests.football-data.org/560.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 6,
+     "draw": 7,
      "lost": 5,
-     "points": 18,
-     "goalsFor": 19,
-     "goalsAgainst": 23,
+     "points": 19,
+     "goalsFor": 20,
+     "goalsAgainst": 24,
      "goalDifference": -4
+    },
+    {
+     "position": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     "playedGames": 16,
+     "won": 5,
+     "draw": 4,
+     "lost": 7,
+     "points": 19,
+     "goalsFor": 16,
+     "goalsAgainst": 29,
+     "goalDifference": -13
     },
     {
      "position": 13,
@@ -8303,13 +8303,13 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 4,
-     "draw": 4,
+     "draw": 5,
      "lost": 7,
-     "points": 16,
-     "goalsFor": 13,
-     "goalsAgainst": 21,
+     "points": 17,
+     "goalsFor": 15,
+     "goalsAgainst": 23,
      "goalDifference": -8
     },
     {
@@ -8357,14 +8357,14 @@
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "won": 3,
      "draw": 4,
-     "lost": 8,
+     "lost": 9,
      "points": 13,
      "goalsFor": 8,
-     "goalsAgainst": 24,
-     "goalDifference": -16
+     "goalsAgainst": 26,
+     "goalDifference": -18
     },
     {
      "position": 19,

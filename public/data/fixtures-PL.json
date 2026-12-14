@@ -6,470 +6,8 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/PL.png"
  },
- "fetchedAt": "2026-12-13T03:03:41.840Z",
+ "fetchedAt": "2026-12-14T02:34:15.146Z",
  "matches": [
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560676,
-   "utcDate": "2026-12-05T12:30:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 61,
-    "name": "Chelsea FC",
-    "shortName": "Chelsea",
-    "tla": "CHE",
-    "crest": "https://crests.football-data.org/61.png"
-   },
-   "awayTeam": {
-    "id": 64,
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV",
-    "crest": "https://crests.football-data.org/64.png"
-   },
-   "score": {
-    "winner": "HOME_TEAM",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 3,
-     "away": 0
-    },
-    "halfTime": {
-     "home": 1,
-     "away": 0
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 11430,
-     "name": "Simon Hooper",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560674,
-   "utcDate": "2026-12-05T15:00:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 341,
-    "name": "Leeds United FC",
-    "shortName": "Leeds United",
-    "tla": "LEE",
-    "crest": "https://crests.football-data.org/341.png"
-   },
-   "awayTeam": {
-    "id": 349,
-    "name": "Ipswich Town FC",
-    "shortName": "Ipswich Town",
-    "tla": "IPS",
-    "crest": "https://crests.football-data.org/349.png"
-   },
-   "score": {
-    "winner": "HOME_TEAM",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 2,
-     "away": 1
-    },
-    "halfTime": {
-     "home": 1,
-     "away": 0
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 14701,
-     "name": "Joshua Smith",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560678,
-   "utcDate": "2026-12-05T15:00:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 1044,
-    "name": "AFC Bournemouth",
-    "shortName": "Bournemouth",
-    "tla": "BOU",
-    "crest": "https://crests.football-data.org/bournemouth.png"
-   },
-   "awayTeam": {
-    "id": 322,
-    "name": "Hull City AFC",
-    "shortName": "Hull City",
-    "tla": "HUL",
-    "crest": "https://crests.football-data.org/322.png"
-   },
-   "score": {
-    "winner": "AWAY_TEAM",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 0,
-     "away": 2
-    },
-    "halfTime": {
-     "home": 0,
-     "away": 1
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 11327,
-     "name": "John Brooks",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560679,
-   "utcDate": "2026-12-05T15:00:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png"
-   },
-   "awayTeam": {
-    "id": 354,
-    "name": "Crystal Palace FC",
-    "shortName": "Crystal Palace",
-    "tla": "CRY",
-    "crest": "https://crests.football-data.org/354.png"
-   },
-   "score": {
-    "winner": "DRAW",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 3,
-     "away": 3
-    },
-    "halfTime": {
-     "home": 0,
-     "away": 3
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 11494,
-     "name": "Stuart Attwell",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560673,
-   "utcDate": "2026-12-05T16:35:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 66,
-    "name": "Manchester United FC",
-    "shortName": "Man United",
-    "tla": "MUN",
-    "crest": "https://crests.football-data.org/66.png"
-   },
-   "awayTeam": {
-    "id": 1076,
-    "name": "Coventry City FC",
-    "shortName": "Coventry City",
-    "tla": "COV",
-    "crest": "https://crests.football-data.org/1076.png"
-   },
-   "score": {
-    "winner": "HOME_TEAM",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 3,
-     "away": 1
-    },
-    "halfTime": {
-     "home": 3,
-     "away": 0
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 11423,
-     "name": "Andy Madley",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560680,
-   "utcDate": "2026-12-05T17:30:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 351,
-    "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
-    "tla": "NOT",
-    "crest": "https://crests.football-data.org/351.png"
-   },
-   "awayTeam": {
-    "id": 397,
-    "name": "Brighton & Hove Albion FC",
-    "shortName": "Brighton Hove",
-    "tla": "BHA",
-    "crest": "https://crests.football-data.org/397.png"
-   },
-   "score": {
-    "winner": "DRAW",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 0,
-     "away": 0
-    },
-    "halfTime": {
-     "home": 0,
-     "away": 0
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 11443,
-     "name": "Chris Kavanagh",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 15,
-    "winner": null
-   },
-   "id": 560677,
-   "utcDate": "2026-12-05T20:00:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
-   "homeTeam": {
-    "id": 402,
-    "name": "Brentford FC",
-    "shortName": "Brentford",
-    "tla": "BRE",
-    "crest": "https://crests.football-data.org/402.png"
-   },
-   "awayTeam": {
-    "id": 65,
-    "name": "Manchester City FC",
-    "shortName": "Man City",
-    "tla": "MCI",
-    "crest": "https://crests.football-data.org/65.png"
-   },
-   "score": {
-    "winner": "DRAW",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    },
-    "halfTime": {
-     "home": 0,
-     "away": 1
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 23568,
-     "name": "Jarred Gillett",
-     "type": "REFEREE",
-     "nationality": "Australia"
-    }
-   ]
-  },
   {
    "area": {
     "id": 2072,
@@ -497,7 +35,7 @@
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 67,
     "name": "Newcastle United FC",
@@ -563,7 +101,7 @@
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -629,7 +167,7 @@
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 73,
     "name": "Tottenham Hotspur FC",
@@ -695,7 +233,7 @@
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -761,7 +299,7 @@
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -827,7 +365,7 @@
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -893,7 +431,7 @@
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -955,11 +493,11 @@
    },
    "id": 560682,
    "utcDate": "2026-12-13T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:00Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -975,21 +513,28 @@
     "crest": "https://crests.football-data.org/351.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11446,
+     "name": "Robert Jones",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1014,11 +559,11 @@
    },
    "id": 560685,
    "utcDate": "2026-12-13T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:00Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -1034,21 +579,28 @@
     "crest": "https://crests.football-data.org/62.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11469,
+     "name": "Darren England",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1073,11 +625,11 @@
    },
    "id": 560688,
    "utcDate": "2026-12-13T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -1093,21 +645,28 @@
     "crest": "https://crests.football-data.org/bournemouth.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11423,
+     "name": "Andy Madley",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1132,11 +691,11 @@
    },
    "id": 560687,
    "utcDate": "2026-12-13T16:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:01Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 1076,
     "name": "Coventry City FC",
@@ -1152,21 +711,28 @@
     "crest": "https://crests.football-data.org/58.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 6
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 2
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 23568,
+     "name": "Jarred Gillett",
+     "type": "REFEREE",
+     "nationality": "Australia"
+    }
+   ]
   },
   {
    "area": {
@@ -1191,11 +757,11 @@
    },
    "id": 560683,
    "utcDate": "2026-12-13T19:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -1211,21 +777,28 @@
     "crest": "https://crests.football-data.org/66.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11430,
+     "name": "Simon Hooper",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1254,7 +827,7 @@
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:01Z",
+   "lastUpdated": "2026-12-14T01:32:00Z",
    "homeTeam": {
     "id": 322,
     "name": "Hull City AFC",
@@ -1313,7 +886,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:02Z",
+   "lastUpdated": "2026-12-14T01:32:01Z",
    "homeTeam": {
     "id": 402,
     "name": "Brentford FC",
@@ -1372,7 +945,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:03Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 341,
     "name": "Leeds United FC",
@@ -1431,7 +1004,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:03Z",
+   "lastUpdated": "2026-12-14T01:32:02Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -1490,7 +1063,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:03Z",
+   "lastUpdated": "2026-12-14T01:32:02Z",
    "homeTeam": {
     "id": 1044,
     "name": "AFC Bournemouth",
@@ -1549,7 +1122,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T01:32:03Z",
+   "lastUpdated": "2026-12-14T01:32:05Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -1608,7 +1181,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T01:32:05Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -1667,7 +1240,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T01:32:05Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -1726,7 +1299,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T01:32:05Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -1785,7 +1358,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T01:32:06Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -1844,7 +1417,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 61,
     "name": "Chelsea FC",
@@ -1903,7 +1476,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -1962,7 +1535,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -2021,7 +1594,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -2080,7 +1653,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 73,
     "name": "Tottenham Hotspur FC",
@@ -2139,7 +1712,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -2198,7 +1771,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 322,
     "name": "Hull City AFC",
@@ -2257,7 +1830,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 67,
     "name": "Newcastle United FC",
@@ -2316,7 +1889,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 1076,
     "name": "Coventry City FC",
@@ -2375,7 +1948,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -2434,7 +2007,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -2493,7 +2066,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 322,
     "name": "Hull City AFC",
@@ -2552,7 +2125,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 73,
     "name": "Tottenham Hotspur FC",
@@ -2611,7 +2184,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -2670,7 +2243,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -2729,7 +2302,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 1076,
     "name": "Coventry City FC",
@@ -2788,7 +2361,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 67,
     "name": "Newcastle United FC",
@@ -2847,7 +2420,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -2906,7 +2479,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -2965,7 +2538,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -3024,7 +2597,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -3083,7 +2656,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 341,
     "name": "Leeds United FC",
@@ -3142,7 +2715,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -3201,7 +2774,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 402,
     "name": "Brentford FC",
@@ -3260,7 +2833,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -3319,7 +2892,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -3378,7 +2951,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -3437,7 +3010,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -3496,7 +3069,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 1044,
     "name": "AFC Bournemouth",
@@ -3555,7 +3128,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 61,
     "name": "Chelsea FC",
@@ -3614,7 +3187,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -3673,7 +3246,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -3732,7 +3305,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -3791,7 +3364,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -3850,7 +3423,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -3909,7 +3482,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -3968,7 +3541,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -4027,7 +3600,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -4086,7 +3659,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -4145,7 +3718,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 341,
     "name": "Leeds United FC",
@@ -4204,7 +3777,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-13T00:20:34Z",
+   "lastUpdated": "2026-12-14T00:21:02Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
