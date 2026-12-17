@@ -10,7 +10,7 @@
   "id": 2502,
   "startDate": "2026-08-21",
   "endDate": "2027-05-30",
-  "currentMatchday": 15,
+  "currentMatchday": 16,
   "winner": null
  },
  "scorers": [
@@ -239,10 +239,10 @@
     "lastName": "Rogers",
     "dateOfBirth": "2002-07-26",
     "nationality": "England",
-    "section": "Midfield",
+    "section": "Offence",
     "position": null,
     "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:29Z"
+    "lastUpdated": "2026-12-17T16:33:40Z"
    },
    "team": {
     "id": 61,

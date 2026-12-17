@@ -39,12 +39,12 @@
   }
  ],
  "coach": {
-  "id": 206352,
+  "id": null,
   "firstName": null,
   "lastName": null,
-  "name": "Andoni Iraola",
-  "dateOfBirth": "1982-06-22",
-  "nationality": "Spain",
+  "name": null,
+  "dateOfBirth": null,
+  "nationality": null,
   "contract": {
    "start": null,
    "until": null
@@ -134,6 +134,13 @@
    "position": "Defence",
    "dateOfBirth": "2003-07-09",
    "nationality": "Northern Ireland"
+  },
+  {
+   "id": 187370,
+   "name": "Luke Chambers",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-24",
+   "nationality": "England"
   },
   {
    "id": 192563,
@@ -241,6 +248,13 @@
    "nationality": "Wales"
   },
   {
+   "id": 247657,
+   "name": "Jayden Danns",
+   "position": "Offence",
+   "dateOfBirth": "2006-01-16",
+   "nationality": "England"
+  },
+  {
    "id": 273423,
    "name": "Víctor Muñoz",
    "position": "Offence",
@@ -252,13 +266,6 @@
    "name": "Rio Ngumoha",
    "position": "Offence",
    "dateOfBirth": "2008-08-29",
-   "nationality": "England"
-  },
-  {
-   "id": 302268,
-   "name": "Joshua Sonni-Lambie",
-   "position": null,
-   "dateOfBirth": "2007-11-16",
    "nationality": "England"
   }
  ],

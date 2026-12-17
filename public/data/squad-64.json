@@ -110,6 +110,15 @@
    "photo": null
   },
   {
+   "id": 187370,
+   "name": "Luke Chambers",
+   "position": "Defence",
+   "number": null,
+   "age": 22,
+   "nationality": "England",
+   "photo": null
+  },
+  {
    "id": 192563,
    "name": "Giovanni Leoni",
    "position": "Defence",
@@ -245,6 +254,15 @@
    "photo": null
   },
   {
+   "id": 247657,
+   "name": "Jayden Danns",
+   "position": "Offence",
+   "number": null,
+   "age": 20,
+   "nationality": "England",
+   "photo": null
+  },
+  {
    "id": 273423,
    "name": "Víctor Muñoz",
    "position": "Offence",
@@ -259,15 +277,6 @@
    "position": "Offence",
    "number": null,
    "age": 18,
-   "nationality": "England",
-   "photo": null
-  },
-  {
-   "id": 302268,
-   "name": "Joshua Sonni-Lambie",
-   "position": null,
-   "number": null,
-   "age": 19,
    "nationality": "England",
    "photo": null
   }

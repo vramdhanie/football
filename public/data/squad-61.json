@@ -137,15 +137,6 @@
    "photo": null
   },
   {
-   "id": 82140,
-   "name": "Morgan Rogers",
-   "position": "Midfield",
-   "number": null,
-   "age": 24,
-   "nationality": "England",
-   "photo": null
-  },
-  {
    "id": 121103,
    "name": "Moisés Caicedo",
    "position": "Midfield",
@@ -205,6 +196,15 @@
    "position": "Offence",
    "number": null,
    "age": 36,
+   "nationality": "England",
+   "photo": null
+  },
+  {
+   "id": 82140,
+   "name": "Morgan Rogers",
+   "position": "Offence",
+   "number": null,
+   "age": 24,
    "nationality": "England",
    "photo": null
   },

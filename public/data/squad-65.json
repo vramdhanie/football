@@ -110,6 +110,15 @@
    "photo": null
   },
   {
+   "id": 270613,
+   "name": "Kaden Braithwaite",
+   "position": "Defence",
+   "number": null,
+   "age": 18,
+   "nationality": "England",
+   "photo": null
+  },
+  {
    "id": 65,
    "name": "Mateo Kovačić",
    "position": "Midfield",
@@ -160,6 +169,15 @@
    "position": "Midfield",
    "number": null,
    "age": 19,
+   "nationality": "France",
+   "photo": null
+  },
+  {
+   "id": 292499,
+   "name": "Floyd Samba",
+   "position": "Midfield",
+   "number": null,
+   "age": 17,
    "nationality": "France",
    "photo": null
   },

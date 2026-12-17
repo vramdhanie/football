@@ -39,12 +39,12 @@
   }
  ],
  "coach": {
-  "id": 172279,
-  "firstName": "Enzo",
-  "lastName": "Maresca",
-  "name": "Enzo Maresca",
-  "dateOfBirth": "1980-02-10",
-  "nationality": "Italy",
+  "id": null,
+  "firstName": null,
+  "lastName": null,
+  "name": null,
+  "dateOfBirth": null,
+  "nationality": null,
   "contract": {
    "start": null,
    "until": null
@@ -136,6 +136,13 @@
    "nationality": "Brazil"
   },
   {
+   "id": 270613,
+   "name": "Kaden Braithwaite",
+   "position": "Defence",
+   "dateOfBirth": "2008-03-25",
+   "nationality": "England"
+  },
+  {
    "id": 65,
    "name": "Mateo Kovačić",
    "position": "Midfield",
@@ -175,6 +182,13 @@
    "name": "Ayyoub Bouaddi",
    "position": "Midfield",
    "dateOfBirth": "2007-10-02",
+   "nationality": "France"
+  },
+  {
+   "id": 292499,
+   "name": "Floyd Samba",
+   "position": "Midfield",
+   "dateOfBirth": "2009-01-15",
    "nationality": "France"
   },
   {
