@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/BL1.png"
  },
- "fetchedAt": "2026-12-19T02:23:26.221Z",
+ "fetchedAt": "2026-12-19T15:59:05.230Z",
  "matches": [
   {
    "area": {
@@ -691,11 +691,11 @@
    },
    "id": 565895,
    "utcDate": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T00:20:31Z",
+   "lastUpdated": "2026-12-19T15:58:44Z",
    "homeTeam": {
     "id": 719,
     "name": "SV 07 Elversberg",
@@ -711,21 +711,28 @@
     "crest": "https://crests.football-data.org/7.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 57517,
+     "name": "Daniel Schlager",
+     "type": "REFEREE",
+     "nationality": "Germany"
+    }
+   ]
   },
   {
    "area": {
@@ -750,11 +757,11 @@
    },
    "id": 565896,
    "utcDate": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T01:32:00Z",
+   "lastUpdated": "2026-12-19T15:58:12Z",
    "homeTeam": {
     "id": 3,
     "name": "Bayer 04 Leverkusen",
@@ -770,21 +777,28 @@
     "crest": "https://crests.football-data.org/19.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 15408,
+     "name": "Daniel Siebert",
+     "type": "REFEREE",
+     "nationality": "Germany"
+    }
+   ]
   },
   {
    "area": {
@@ -809,11 +823,11 @@
    },
    "id": 565899,
    "utcDate": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T00:20:31Z",
+   "lastUpdated": "2026-12-19T15:58:44Z",
    "homeTeam": {
     "id": 15,
     "name": "1. FSV Mainz 05",
@@ -829,21 +843,28 @@
     "crest": "https://crests.football-data.org/1.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 58332,
+     "name": "Max Burda",
+     "type": "REFEREE",
+     "nationality": "Germany"
+    }
+   ]
   },
   {
    "area": {
@@ -868,11 +889,11 @@
    },
    "id": 565901,
    "utcDate": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T00:20:31Z",
+   "lastUpdated": "2026-12-19T15:58:44Z",
    "homeTeam": {
     "id": 16,
     "name": "FC Augsburg",
@@ -888,21 +909,28 @@
     "crest": "https://crests.football-data.org/29.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 253,
+     "name": "Harm Osmers",
+     "type": "REFEREE",
+     "nationality": "Germany"
+    }
+   ]
   },
   {
    "area": {
@@ -961,7 +989,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 57519,
+     "name": "Robert Schröder",
+     "type": "REFEREE",
+     "nationality": "Germany"
+    }
+   ]
   },
   {
    "area": {

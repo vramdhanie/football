@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-19T02:23:42.173Z",
+ "fetchedAt": "2026-12-19T15:59:20.387Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -5933,14 +5933,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -6023,14 +6023,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,
@@ -6298,14 +6298,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -6388,14 +6388,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,
@@ -6663,14 +6663,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -6753,14 +6753,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,
@@ -7028,14 +7028,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -7118,14 +7118,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,
@@ -7393,14 +7393,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -7483,14 +7483,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,
@@ -7758,14 +7758,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -7848,14 +7848,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,
@@ -8123,14 +8123,14 @@
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png"
      },
-     "playedGames": 16,
-     "won": 7,
+     "playedGames": 17,
+     "won": 8,
      "draw": 5,
      "lost": 4,
-     "points": 26,
-     "goalsFor": 28,
+     "points": 29,
+     "goalsFor": 32,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 9
     },
     {
      "position": 6,
@@ -8213,14 +8213,14 @@
       "tla": "SAN",
       "crest": "https://crests.football-data.org/5335.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 6,
      "draw": 3,
-     "lost": 7,
+     "lost": 8,
      "points": 21,
      "goalsFor": 25,
-     "goalsAgainst": 36,
-     "goalDifference": -11
+     "goalsAgainst": 40,
+     "goalDifference": -15
     },
     {
      "position": 11,

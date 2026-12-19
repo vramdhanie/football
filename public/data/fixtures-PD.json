@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-19T02:23:42.172Z",
+ "fetchedAt": "2026-12-19T15:59:20.386Z",
  "matches": [
   {
    "area": {
@@ -691,11 +691,11 @@
    },
    "id": 564797,
    "utcDate": "2026-12-19T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T00:20:32Z",
+   "lastUpdated": "2026-12-19T15:00:36Z",
    "homeTeam": {
     "id": 559,
     "name": "Sevilla FC",
@@ -711,21 +711,28 @@
     "crest": "https://crests.football-data.org/5335.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 0
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 207113,
+     "name": "César Soto Grado",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {
@@ -750,11 +757,11 @@
    },
    "id": 564791,
    "utcDate": "2026-12-19T15:15:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T00:20:32Z",
+   "lastUpdated": "2026-12-19T15:59:16Z",
    "homeTeam": {
     "id": 95,
     "name": "Valencia CF",
@@ -770,11 +777,11 @@
     "crest": "https://crests.football-data.org/80.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     },
     "halfTime": {
      "home": null,
@@ -784,7 +791,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 15628,
+     "name": "Ricardo de Burgos",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {
@@ -843,7 +857,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 215612,
+     "name": "Manuel Orellana Cid",
+     "type": "REFEREE",
+     "nationality": "Spain"
+    }
+   ]
   },
   {
    "area": {

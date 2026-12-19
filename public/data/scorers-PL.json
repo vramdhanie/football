@@ -40,8 +40,8 @@
     "venue": "Etihad Stadium",
     "lastUpdated": "2022-02-10T19:48:37Z"
    },
-   "playedMatches": 15,
-   "goals": 13,
+   "playedMatches": 16,
+   "goals": 14,
    "assists": null,
    "penalties": 1
   },
@@ -75,6 +75,37 @@
    "goals": 9,
    "assists": 1,
    "penalties": null
+  },
+  {
+   "player": {
+    "id": 8076,
+    "name": "Harvey Barnes",
+    "firstName": "Harvey",
+    "lastName": "Barnes",
+    "dateOfBirth": "1997-12-09",
+    "nationality": "England",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-07-15T09:25:44Z"
+   },
+   "team": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "tla": "NEW",
+    "crest": "https://crests.football-data.org/67.png",
+    "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+    "website": "http://www.nufc.co.uk",
+    "founded": 1881,
+    "clubColors": "Black / White",
+    "venue": "St. James' Park",
+    "lastUpdated": "2022-09-28T18:51:07Z"
+   },
+   "playedMatches": 16,
+   "goals": 8,
+   "assists": 3,
+   "penalties": 1
   },
   {
    "player": {
@@ -164,7 +195,7 @@
     "venue": "Elland Road",
     "lastUpdated": "2022-02-10T19:27:14Z"
    },
-   "playedMatches": 15,
+   "playedMatches": 16,
    "goals": 7,
    "assists": 2,
    "penalties": 1
@@ -226,7 +257,7 @@
     "venue": "Vitality Stadium",
     "lastUpdated": "2024-08-29T08:54:34Z"
    },
-   "playedMatches": 15,
+   "playedMatches": 16,
    "goals": 6,
    "assists": 1,
    "penalties": null
@@ -261,37 +292,6 @@
    "goals": 6,
    "assists": 2,
    "penalties": null
-  },
-  {
-   "player": {
-    "id": 8076,
-    "name": "Harvey Barnes",
-    "firstName": "Harvey",
-    "lastName": "Barnes",
-    "dateOfBirth": "1997-12-09",
-    "nationality": "England",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-07-15T09:25:44Z"
-   },
-   "team": {
-    "id": 67,
-    "name": "Newcastle United FC",
-    "shortName": "Newcastle",
-    "tla": "NEW",
-    "crest": "https://crests.football-data.org/67.png",
-    "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
-    "website": "http://www.nufc.co.uk",
-    "founded": 1881,
-    "clubColors": "Black / White",
-    "venue": "St. James' Park",
-    "lastUpdated": "2022-09-28T18:51:07Z"
-   },
-   "playedMatches": 15,
-   "goals": 6,
-   "assists": 2,
-   "penalties": 1
   },
   {
    "player": {

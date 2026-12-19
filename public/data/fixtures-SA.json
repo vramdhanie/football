@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/c111.png"
  },
- "fetchedAt": "2026-12-19T02:23:34.196Z",
+ "fetchedAt": "2026-12-19T15:59:12.805Z",
  "matches": [
   {
    "area": {
@@ -823,11 +823,11 @@
    },
    "id": 558480,
    "utcDate": "2026-12-19T14:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-19T00:20:32Z",
+   "lastUpdated": "2026-12-19T15:58:12Z",
    "homeTeam": {
     "id": 471,
     "name": "US Sassuolo Calcio",
@@ -843,21 +843,28 @@
     "crest": "https://crests.football-data.org/112.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11006,
+     "name": "Rosario Abisso",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
@@ -916,7 +923,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11119,
+     "name": "Livio Marinelli",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
