@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2026-12-20T02:02:59.906Z",
+ "fetchedAt": "2026-12-20T16:16:22.392Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -6035,6 +6035,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -6051,7 +6069,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -6069,7 +6087,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -6085,24 +6103,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -6203,14 +6203,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   },
@@ -6400,6 +6400,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -6416,7 +6434,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -6434,7 +6452,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -6450,24 +6468,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -6568,14 +6568,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   },
@@ -6765,6 +6765,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -6781,7 +6799,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -6799,7 +6817,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -6815,24 +6833,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -6933,14 +6933,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   },
@@ -7130,6 +7130,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -7146,7 +7164,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -7164,7 +7182,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -7180,24 +7198,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -7298,14 +7298,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   },
@@ -7495,6 +7495,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -7511,7 +7529,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -7529,7 +7547,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -7545,24 +7563,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -7663,14 +7663,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   },
@@ -7860,6 +7860,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -7876,7 +7894,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -7894,7 +7912,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -7910,24 +7928,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -8028,14 +8028,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   },
@@ -8225,6 +8225,24 @@
     {
      "position": 11,
      "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     "playedGames": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "points": 21,
+     "goalsFor": 21,
+     "goalsAgainst": 32,
+     "goalDifference": -11
+    },
+    {
+     "position": 12,
+     "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -8241,7 +8259,7 @@
      "goalDifference": -15
     },
     {
-     "position": 12,
+     "position": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -8259,7 +8277,7 @@
      "goalDifference": -4
     },
     {
-     "position": 13,
+     "position": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -8275,24 +8293,6 @@
      "goalsFor": 17,
      "goalsAgainst": 32,
      "goalDifference": -15
-    },
-    {
-     "position": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano",
-      "tla": "RAY",
-      "crest": "https://crests.football-data.org/87.png"
-     },
-     "playedGames": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "points": 18,
-     "goalsFor": 18,
-     "goalsAgainst": 30,
-     "goalDifference": -12
     },
     {
      "position": 15,
@@ -8393,14 +8393,14 @@
       "tla": "MAL",
       "crest": "https://crests.football-data.org/84.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
+     "lost": 12,
      "points": 5,
-     "goalsFor": 13,
-     "goalsAgainst": 40,
-     "goalDifference": -27
+     "goalsFor": 15,
+     "goalsAgainst": 43,
+     "goalDifference": -28
     }
    ]
   }

@@ -233,6 +233,37 @@
   },
   {
    "player": {
+    "id": 221308,
+    "name": "Adrián",
+    "firstName": "",
+    "lastName": "Adrián Niño",
+    "dateOfBirth": "2004-06-19",
+    "nationality": "Spain",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2024-12-06T09:41:03Z"
+   },
+   "team": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga",
+    "tla": "MAL",
+    "crest": "https://crests.football-data.org/84.png",
+    "address": "Paseo de Martiricos, s/n Málaga 29011",
+    "website": "http://www.malagacf.es",
+    "founded": 1933,
+    "clubColors": "Blue / White",
+    "venue": "Estadio La Rosaleda",
+    "lastUpdated": "2022-07-26T17:35:29Z"
+   },
+   "playedMatches": 13,
+   "goals": 9,
+   "assists": 1,
+   "penalties": null
+  },
+  {
+   "player": {
     "id": 136646,
     "name": "Georges Mikautadze",
     "firstName": "Georges",
@@ -288,41 +319,10 @@
     "venue": "Estadio Wanda Metropolitano",
     "lastUpdated": "2026-07-04T11:58:34Z"
    },
-   "playedMatches": 17,
+   "playedMatches": 18,
    "goals": 8,
    "assists": 2,
    "penalties": 5
-  },
-  {
-   "player": {
-    "id": 7801,
-    "name": "Pierre-Emerick Aubameyang",
-    "firstName": "Pierre-Emerick",
-    "lastName": "Aubameyang",
-    "dateOfBirth": "1989-06-18",
-    "nationality": "Gabon",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-08-09T17:00:06Z"
-   },
-   "team": {
-    "id": 560,
-    "name": "RC Deportivo La Coruña",
-    "shortName": "Deportivo",
-    "tla": "DEP",
-    "crest": "https://crests.football-data.org/560.png",
-    "address": "Plaza de Pontevedra, 19 A Coruña 15003",
-    "website": "http://www.rcdeportivo.es",
-    "founded": 1906,
-    "clubColors": "Blue / White",
-    "venue": "Estadio Abanca-Riazor",
-    "lastUpdated": "2024-07-29T17:11:14Z"
-   },
-   "playedMatches": 13,
-   "goals": 7,
-   "assists": 2,
-   "penalties": null
   }
  ]
 }

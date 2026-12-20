@@ -164,7 +164,7 @@
     "venue": "Schwarzwald-Stadion",
     "lastUpdated": "2024-07-29T17:13:41Z"
    },
-   "playedMatches": 13,
+   "playedMatches": 14,
    "goals": 8,
    "assists": 1,
    "penalties": null
@@ -295,29 +295,29 @@
   },
   {
    "player": {
-    "id": 101074,
-    "name": "Felix Kalu Nmecha",
-    "firstName": "Felix",
-    "lastName": "Nmecha",
-    "dateOfBirth": "2000-10-10",
-    "nationality": "Germany",
-    "section": "Midfield",
+    "id": 145293,
+    "name": "Yuito Suzuki",
+    "firstName": "Yuito",
+    "lastName": "Suzuki",
+    "dateOfBirth": "2001-10-25",
+    "nationality": "Japan",
+    "section": "Offence",
     "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:31Z"
+    "shirtNumber": 37,
+    "lastUpdated": "2026-07-20T16:51:42Z"
    },
    "team": {
-    "id": 4,
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund",
-    "tla": "BVB",
-    "crest": "https://crests.football-data.org/4.png",
-    "address": "Rheinlanddamm 207-209 Dortmund 44137",
-    "website": "http://www.bvb.de",
-    "founded": 1909,
-    "clubColors": "Black / Yellow",
-    "venue": "Signal Iduna Park",
-    "lastUpdated": "2022-02-25T16:50:16Z"
+    "id": 17,
+    "name": "SC Freiburg",
+    "shortName": "Freiburg",
+    "tla": "SCF",
+    "crest": "https://crests.football-data.org/17.png",
+    "address": "Schwarzwaldstraße 193 Freiburg 79117",
+    "website": "http://www.scfreiburg.com",
+    "founded": 1912,
+    "clubColors": "Red / White",
+    "venue": "Schwarzwald-Stadion",
+    "lastUpdated": "2024-07-29T17:13:41Z"
    },
    "playedMatches": 13,
    "goals": 7,

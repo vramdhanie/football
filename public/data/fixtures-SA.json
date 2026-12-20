@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/c111.png"
  },
- "fetchedAt": "2026-12-20T02:02:52.549Z",
+ "fetchedAt": "2026-12-20T16:16:14.763Z",
  "matches": [
   {
    "area": {
@@ -955,11 +955,11 @@
    },
    "id": 558484,
    "utcDate": "2026-12-20T11:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-20T01:32:00Z",
+   "lastUpdated": "2026-12-20T13:34:12Z",
    "homeTeam": {
     "id": 99,
     "name": "ACF Fiorentina",
@@ -975,21 +975,28 @@
     "crest": "https://crests.football-data.org/103.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 3
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11053,
+     "name": "Daniele Chiffi",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
@@ -1014,11 +1021,11 @@
    },
    "id": 558487,
    "utcDate": "2026-12-20T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-20T00:20:30Z",
+   "lastUpdated": "2026-12-20T16:10:16Z",
    "homeTeam": {
     "id": 586,
     "name": "Torino FC",
@@ -1034,21 +1041,28 @@
     "crest": "https://crests.football-data.org/104.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 145272,
+     "name": "Davide Di Marco",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
@@ -1073,11 +1087,11 @@
    },
    "id": 558488,
    "utcDate": "2026-12-20T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-20T01:32:00Z",
+   "lastUpdated": "2026-12-20T15:59:48Z",
    "homeTeam": {
     "id": 454,
     "name": "Venezia FC",
@@ -1093,21 +1107,28 @@
     "crest": "https://crests.football-data.org/5911.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 10985,
+     "name": "Michael Fabbri",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
@@ -1166,7 +1187,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11065,
+     "name": "Daniele Doveri",
+     "type": "REFEREE",
+     "nationality": "Italy"
+    }
+   ]
   },
   {
    "area": {
