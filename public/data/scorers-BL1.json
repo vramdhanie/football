@@ -41,9 +41,9 @@
     "lastUpdated": "2022-02-25T16:43:07Z"
    },
    "playedMatches": 14,
-   "goals": 13,
+   "goals": 14,
    "assists": 2,
-   "penalties": 2
+   "penalties": 3
   },
   {
    "player": {
@@ -202,6 +202,37 @@
   },
   {
    "player": {
+    "id": 8484,
+    "name": "Christopher Nkunku",
+    "firstName": "Christopher",
+    "lastName": "Nkunku",
+    "dateOfBirth": "1997-11-14",
+    "nationality": "France",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-08-19T06:54:15Z"
+   },
+   "team": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig",
+    "tla": "RBL",
+    "crest": "https://crests.football-data.org/721.png",
+    "address": "Neumarkt 29-33 Leipzig 04109",
+    "website": "http://www.dierotenbullen.com",
+    "founded": 2009,
+    "clubColors": "White / Red",
+    "venue": "Red Bull Arena",
+    "lastUpdated": "2022-02-19T09:03:00Z"
+   },
+   "playedMatches": 13,
+   "goals": 8,
+   "assists": 3,
+   "penalties": 1
+  },
+  {
+   "player": {
     "id": 113765,
     "name": "Michael Olise",
     "firstName": "Michael",
@@ -290,37 +321,6 @@
    },
    "playedMatches": 13,
    "goals": 7,
-   "assists": null,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 145293,
-    "name": "Yuito Suzuki",
-    "firstName": "Yuito",
-    "lastName": "Suzuki",
-    "dateOfBirth": "2001-10-25",
-    "nationality": "Japan",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": 37,
-    "lastUpdated": "2026-07-20T16:51:42Z"
-   },
-   "team": {
-    "id": 17,
-    "name": "SC Freiburg",
-    "shortName": "Freiburg",
-    "tla": "SCF",
-    "crest": "https://crests.football-data.org/17.png",
-    "address": "Schwarzwaldstraße 193 Freiburg 79117",
-    "website": "http://www.scfreiburg.com",
-    "founded": 1912,
-    "clubColors": "Red / White",
-    "venue": "Schwarzwald-Stadion",
-    "lastUpdated": "2024-07-29T17:13:41Z"
-   },
-   "playedMatches": 12,
-   "goals": 6,
    "assists": null,
    "penalties": null
   }

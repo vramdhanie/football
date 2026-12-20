@@ -40,9 +40,9 @@
     "venue": "Camp Nou",
     "lastUpdated": "2024-07-29T17:09:22Z"
    },
-   "playedMatches": 16,
-   "goals": 22,
-   "assists": 3,
+   "playedMatches": 17,
+   "goals": 24,
+   "assists": 4,
    "penalties": 5
   },
   {
@@ -164,7 +164,7 @@
     "venue": "Camp Nou",
     "lastUpdated": "2024-07-29T17:09:22Z"
    },
-   "playedMatches": 15,
+   "playedMatches": 16,
    "goals": 10,
    "assists": 6,
    "penalties": null
@@ -195,7 +195,7 @@
     "venue": "Estadio El Sadar",
     "lastUpdated": "2024-07-29T17:09:06Z"
    },
-   "playedMatches": 16,
+   "playedMatches": 17,
    "goals": 10,
    "assists": null,
    "penalties": 5
@@ -230,6 +230,37 @@
    "goals": 9,
    "assists": 1,
    "penalties": null
+  },
+  {
+   "player": {
+    "id": 136646,
+    "name": "Georges Mikautadze",
+    "firstName": "Georges",
+    "lastName": "Mikautadze",
+    "dateOfBirth": "2000-10-31",
+    "nationality": "Georgia",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": 18,
+    "lastUpdated": "2026-08-09T17:00:04Z"
+   },
+   "team": {
+    "id": 94,
+    "name": "Villarreal CF",
+    "shortName": "Villarreal",
+    "tla": "VIL",
+    "crest": "https://crests.football-data.org/94.png",
+    "address": "Camino Miralcamp, s/n Villarreal 12540",
+    "website": "http://www.villarrealcf.es",
+    "founded": 1923,
+    "clubColors": "Yellow / Blue",
+    "venue": "Estadio de la Cerámica",
+    "lastUpdated": "2022-02-22T18:26:04Z"
+   },
+   "playedMatches": 17,
+   "goals": 8,
+   "assists": 1,
+   "penalties": 2
   },
   {
    "player": {
@@ -291,37 +322,6 @@
    "playedMatches": 13,
    "goals": 7,
    "assists": 2,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 213278,
-    "name": "Álex Baena",
-    "firstName": "",
-    "lastName": "Álex Baena",
-    "dateOfBirth": "2001-07-20",
-    "nationality": "Spain",
-    "section": "Midfield",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:30Z"
-   },
-   "team": {
-    "id": 78,
-    "name": "Club Atlético de Madrid",
-    "shortName": "Atleti",
-    "tla": "ATL",
-    "crest": "https://crests.football-data.org/78.png",
-    "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-    "website": "http://www.clubatleticodemadrid.com",
-    "founded": 1903,
-    "clubColors": "Red / White / Blue",
-    "venue": "Estadio Wanda Metropolitano",
-    "lastUpdated": "2026-07-04T11:58:34Z"
-   },
-   "playedMatches": 16,
-   "goals": 7,
-   "assists": 4,
    "penalties": null
   }
  ]
