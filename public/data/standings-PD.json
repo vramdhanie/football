@@ -85,15 +85,15 @@
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "form": null,
-     "won": 9,
+     "won": 10,
      "draw": 4,
      "lost": 3,
-     "points": 31,
-     "goalsFor": 28,
+     "points": 34,
+     "goalsFor": 29,
      "goalsAgainst": 23,
-     "goalDifference": 5
+     "goalDifference": 6
     },
     {
      "position": 5,
@@ -161,15 +161,15 @@
       "tla": "ATH",
       "crest": "https://crests.football-data.org/77.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "form": null,
      "won": 6,
      "draw": 6,
-     "lost": 4,
+     "lost": 5,
      "points": 24,
      "goalsFor": 26,
-     "goalsAgainst": 17,
-     "goalDifference": 9
+     "goalsAgainst": 18,
+     "goalDifference": 8
     },
     {
      "position": 9,
