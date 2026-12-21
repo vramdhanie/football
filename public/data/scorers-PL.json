@@ -202,6 +202,37 @@
   },
   {
    "player": {
+    "id": 3257,
+    "name": "Bruno Fernandes",
+    "firstName": "",
+    "lastName": "Bruno Fernandes",
+    "dateOfBirth": "1994-09-08",
+    "nationality": "Portugal",
+    "section": "Midfield",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-06-01T11:16:29Z"
+   },
+   "team": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png",
+    "address": "Sir Matt Busby Way Manchester M16 0RA",
+    "website": "http://www.manutd.com",
+    "founded": 1878,
+    "clubColors": "Red / White",
+    "venue": "Old Trafford",
+    "lastUpdated": "2022-02-10T19:27:46Z"
+   },
+   "playedMatches": 16,
+   "goals": 7,
+   "assists": 4,
+   "penalties": 3
+  },
+  {
+   "player": {
     "id": 4359,
     "name": "Oliver McBurnie",
     "firstName": "Oliver",
@@ -233,6 +264,37 @@
   },
   {
    "player": {
+    "id": 171,
+    "name": "Kai Havertz",
+    "firstName": "Kai",
+    "lastName": "Havertz",
+    "dateOfBirth": "1999-06-11",
+    "nationality": "Germany",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-06-01T11:16:31Z"
+   },
+   "team": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "tla": "ARS",
+    "crest": "https://crests.football-data.org/57.png",
+    "address": "75 Drayton Park London N5 1BU",
+    "website": "http://www.arsenal.com",
+    "founded": 1886,
+    "clubColors": "Red / White",
+    "venue": "Emirates Stadium",
+    "lastUpdated": "2022-02-10T19:48:56Z"
+   },
+   "playedMatches": 16,
+   "goals": 6,
+   "assists": 1,
+   "penalties": 1
+  },
+  {
+   "player": {
     "id": 6396,
     "name": "Marcus Tavernier",
     "firstName": "Marcus",
@@ -261,68 +323,6 @@
    "goals": 6,
    "assists": 1,
    "penalties": null
-  },
-  {
-   "player": {
-    "id": 82140,
-    "name": "Morgan Rogers",
-    "firstName": "Morgan",
-    "lastName": "Rogers",
-    "dateOfBirth": "2002-07-26",
-    "nationality": "England",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-12-17T16:33:40Z"
-   },
-   "team": {
-    "id": 61,
-    "name": "Chelsea FC",
-    "shortName": "Chelsea",
-    "tla": "CHE",
-    "crest": "https://crests.football-data.org/61.png",
-    "address": "Fulham Road London SW6 1HS",
-    "website": "http://www.chelseafc.com",
-    "founded": 1905,
-    "clubColors": "Royal Blue / White",
-    "venue": "Stamford Bridge",
-    "lastUpdated": "2022-02-10T19:24:40Z"
-   },
-   "playedMatches": 15,
-   "goals": 6,
-   "assists": 2,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 8273,
-    "name": "Pascal Groß",
-    "firstName": "Pascal",
-    "lastName": "Groß",
-    "dateOfBirth": "1991-06-15",
-    "nationality": "Germany",
-    "section": "Midfield",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:31Z"
-   },
-   "team": {
-    "id": 397,
-    "name": "Brighton & Hove Albion FC",
-    "shortName": "Brighton Hove",
-    "tla": "BHA",
-    "crest": "https://crests.football-data.org/397.png",
-    "address": "44 North Road Brighton & Hove BN1 1YR",
-    "website": "http://www.seagulls.co.uk",
-    "founded": 1898,
-    "clubColors": "Blue / White",
-    "venue": "The American Express Community Stadium",
-    "lastUpdated": "2024-07-29T17:18:23Z"
-   },
-   "playedMatches": 16,
-   "goals": 6,
-   "assists": 4,
-   "penalties": 2
   }
  ]
 }

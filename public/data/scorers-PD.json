@@ -71,10 +71,10 @@
     "venue": "Estadio Santiago Bernabéu",
     "lastUpdated": "2022-02-19T08:59:31Z"
    },
-   "playedMatches": 17,
-   "goals": 15,
-   "assists": 3,
-   "penalties": 4
+   "playedMatches": 18,
+   "goals": 17,
+   "assists": 4,
+   "penalties": 5
   },
   {
    "player": {
@@ -295,34 +295,34 @@
   },
   {
    "player": {
-    "id": 16739,
-    "name": "Alejandro Grimaldo",
-    "firstName": "",
-    "lastName": "Álex Grimaldo",
-    "dateOfBirth": "1995-09-20",
-    "nationality": "Spain",
-    "section": "Defence",
+    "id": 11113,
+    "name": "Lucas Boyé",
+    "firstName": "Lucas",
+    "lastName": "Boyé",
+    "dateOfBirth": "1996-02-28",
+    "nationality": "Argentina",
+    "section": "Offence",
     "position": null,
     "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:30Z"
+    "lastUpdated": "2024-08-05T08:21:33Z"
    },
    "team": {
-    "id": 78,
-    "name": "Club Atlético de Madrid",
-    "shortName": "Atleti",
-    "tla": "ATL",
-    "crest": "https://crests.football-data.org/78.png",
-    "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-    "website": "http://www.clubatleticodemadrid.com",
-    "founded": 1903,
-    "clubColors": "Red / White / Blue",
-    "venue": "Estadio Wanda Metropolitano",
-    "lastUpdated": "2026-07-04T11:58:34Z"
+    "id": 263,
+    "name": "Deportivo Alavés",
+    "shortName": "Alavés",
+    "tla": "ALA",
+    "crest": "https://crests.football-data.org/263.png",
+    "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+    "website": "http://www.alaves.com",
+    "founded": 1921,
+    "clubColors": "Blue / White",
+    "venue": "Estadio de Mendizorroza",
+    "lastUpdated": "2022-02-19T08:23:45Z"
    },
-   "playedMatches": 18,
+   "playedMatches": 16,
    "goals": 8,
-   "assists": 2,
-   "penalties": 5
+   "assists": 1,
+   "penalties": 2
   }
  ]
 }

@@ -28,15 +28,15 @@
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "form": null,
-     "won": 10,
+     "won": 11,
      "draw": 4,
      "lost": 1,
-     "points": 34,
-     "goalsFor": 25,
-     "goalsAgainst": 12,
-     "goalDifference": 13
+     "points": 37,
+     "goalsFor": 28,
+     "goalsAgainst": 14,
+     "goalDifference": 14
     },
     {
      "position": 2,
@@ -389,15 +389,15 @@
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png"
      },
-     "playedGames": 15,
+     "playedGames": 16,
      "form": null,
      "won": 2,
      "draw": 5,
-     "lost": 8,
+     "lost": 9,
      "points": 11,
-     "goalsFor": 19,
-     "goalsAgainst": 32,
-     "goalDifference": -13
+     "goalsFor": 21,
+     "goalsAgainst": 35,
+     "goalDifference": -14
     }
    ]
   }
