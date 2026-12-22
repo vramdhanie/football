@@ -140,6 +140,37 @@
   },
   {
    "player": {
+    "id": 260718,
+    "name": "Alysson",
+    "firstName": "",
+    "lastName": "Alysson Edward",
+    "dateOfBirth": "2006-05-05",
+    "nationality": "Brazil",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2024-08-13T09:42:20Z"
+   },
+   "team": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "address": "Villa Park Birmingham B6 6HE",
+    "website": "http://www.avfc.co.uk",
+    "founded": 1872,
+    "clubColors": "Claret / Sky Blue",
+    "venue": "Villa Park",
+    "lastUpdated": "2022-04-03T16:22:14Z"
+   },
+   "playedMatches": 15,
+   "goals": 8,
+   "assists": null,
+   "penalties": null
+  },
+  {
+   "player": {
     "id": 171995,
     "name": "Thierno Barry",
     "firstName": "Thierno",
@@ -230,37 +261,6 @@
    "goals": 7,
    "assists": 4,
    "penalties": 3
-  },
-  {
-   "player": {
-    "id": 260718,
-    "name": "Alysson",
-    "firstName": "",
-    "lastName": "Alysson Edward",
-    "dateOfBirth": "2006-05-05",
-    "nationality": "Brazil",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2024-08-13T09:42:20Z"
-   },
-   "team": {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
-    "address": "Villa Park Birmingham B6 6HE",
-    "website": "http://www.avfc.co.uk",
-    "founded": 1872,
-    "clubColors": "Claret / Sky Blue",
-    "venue": "Villa Park",
-    "lastUpdated": "2022-04-03T16:22:14Z"
-   },
-   "playedMatches": 15,
-   "goals": 7,
-   "assists": null,
-   "penalties": null
   },
   {
    "player": {
