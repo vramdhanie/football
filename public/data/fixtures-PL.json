@@ -6,74 +6,8 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/PL.png"
  },
- "fetchedAt": "2026-12-22T18:04:41.071Z",
+ "fetchedAt": "2026-12-23T03:26:53.656Z",
  "matches": [
-  {
-   "area": {
-    "id": 2072,
-    "name": "England",
-    "code": "ENG",
-    "flag": "https://crests.football-data.org/770.svg"
-   },
-   "competition": {
-    "id": 2021,
-    "name": "Premier League",
-    "code": "PL",
-    "type": "LEAGUE",
-    "emblem": "https://crests.football-data.org/PL.png"
-   },
-   "season": {
-    "id": 2502,
-    "startDate": "2026-08-21",
-    "endDate": "2027-05-30",
-    "currentMatchday": 16,
-    "winner": null
-   },
-   "id": 560684,
-   "utcDate": "2026-12-14T20:00:00Z",
-   "status": "FINISHED",
-   "matchday": 15,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
-   "homeTeam": {
-    "id": 322,
-    "name": "Hull City AFC",
-    "shortName": "Hull City",
-    "tla": "HUL",
-    "crest": "https://crests.football-data.org/322.png"
-   },
-   "awayTeam": {
-    "id": 73,
-    "name": "Tottenham Hotspur FC",
-    "shortName": "Tottenham",
-    "tla": "TOT",
-    "crest": "https://crests.football-data.org/73.png"
-   },
-   "score": {
-    "winner": "HOME_TEAM",
-    "duration": "REGULAR",
-    "fullTime": {
-     "home": 2,
-     "away": 0
-    },
-    "halfTime": {
-     "home": 2,
-     "away": 0
-    }
-   },
-   "odds": {
-    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-   },
-   "referees": [
-    {
-     "id": 11378,
-     "name": "Tony Harrington",
-     "type": "REFEREE",
-     "nationality": "England"
-    }
-   ]
-  },
   {
    "area": {
     "id": 2072,
@@ -101,7 +35,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 402,
     "name": "Brentford FC",
@@ -167,7 +101,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 341,
     "name": "Leeds United FC",
@@ -233,7 +167,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -299,7 +233,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 1044,
     "name": "AFC Bournemouth",
@@ -365,7 +299,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -431,7 +365,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -497,7 +431,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -563,7 +497,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -629,7 +563,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -695,7 +629,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 61,
     "name": "Chelsea FC",
@@ -761,7 +695,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T01:32:00Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -820,7 +754,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -879,7 +813,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -938,7 +872,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T01:32:00Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 73,
     "name": "Tottenham Hotspur FC",
@@ -997,7 +931,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -1056,7 +990,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T01:32:00Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 322,
     "name": "Hull City AFC",
@@ -1115,7 +1049,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T01:32:00Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 67,
     "name": "Newcastle United FC",
@@ -1174,7 +1108,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T01:32:00Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 1076,
     "name": "Coventry City FC",
@@ -1233,7 +1167,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -1292,7 +1226,7 @@
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -1351,7 +1285,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T01:32:00Z",
    "homeTeam": {
     "id": 322,
     "name": "Hull City AFC",
@@ -1410,7 +1344,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T01:32:00Z",
    "homeTeam": {
     "id": 73,
     "name": "Tottenham Hotspur FC",
@@ -1469,7 +1403,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T01:32:01Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -1528,7 +1462,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -1587,7 +1521,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 1076,
     "name": "Coventry City FC",
@@ -1646,7 +1580,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 67,
     "name": "Newcastle United FC",
@@ -1705,7 +1639,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -1764,7 +1698,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -1823,7 +1757,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -1882,7 +1816,7 @@
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -1941,7 +1875,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 341,
     "name": "Leeds United FC",
@@ -2000,7 +1934,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -2059,7 +1993,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 402,
     "name": "Brentford FC",
@@ -2118,7 +2052,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -2177,7 +2111,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -2236,7 +2170,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -2295,7 +2229,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -2354,7 +2288,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 1044,
     "name": "AFC Bournemouth",
@@ -2413,7 +2347,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 61,
     "name": "Chelsea FC",
@@ -2472,7 +2406,7 @@
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -2531,7 +2465,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -2590,7 +2524,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -2649,7 +2583,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -2708,7 +2642,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 62,
     "name": "Everton FC",
@@ -2767,7 +2701,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -2826,7 +2760,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 63,
     "name": "Fulham FC",
@@ -2885,7 +2819,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 354,
     "name": "Crystal Palace FC",
@@ -2944,7 +2878,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 349,
     "name": "Ipswich Town FC",
@@ -3003,7 +2937,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 341,
     "name": "Leeds United FC",
@@ -3062,7 +2996,7 @@
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 66,
     "name": "Manchester United FC",
@@ -3121,7 +3055,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 1076,
     "name": "Coventry City FC",
@@ -3180,7 +3114,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 65,
     "name": "Manchester City FC",
@@ -3239,7 +3173,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 61,
     "name": "Chelsea FC",
@@ -3298,7 +3232,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -3357,7 +3291,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 322,
     "name": "Hull City AFC",
@@ -3416,7 +3350,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 67,
     "name": "Newcastle United FC",
@@ -3475,7 +3409,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 58,
     "name": "Aston Villa FC",
@@ -3534,7 +3468,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 1044,
     "name": "AFC Bournemouth",
@@ -3593,7 +3527,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 73,
     "name": "Tottenham Hotspur FC",
@@ -3652,7 +3586,7 @@
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-22T00:20:29Z",
+   "lastUpdated": "2026-12-23T00:20:29Z",
    "homeTeam": {
     "id": 402,
     "name": "Brentford FC",
