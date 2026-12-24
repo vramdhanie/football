@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/PL.png"
  },
- "fetchedAt": "2026-12-24T03:31:31.123Z",
+ "fetchedAt": "2026-12-24T17:51:31.427Z",
  "matches": [
   {
    "area": {
@@ -497,7 +497,7 @@
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2026-12-24T00:20:28Z",
+   "lastUpdated": "2026-12-24T14:25:13Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
