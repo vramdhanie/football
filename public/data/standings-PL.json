@@ -28,14 +28,14 @@
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png"
      },
-     "playedGames": 16,
+     "playedGames": 17,
      "form": null,
      "won": 11,
-     "draw": 4,
+     "draw": 5,
      "lost": 1,
-     "points": 37,
-     "goalsFor": 28,
-     "goalsAgainst": 14,
+     "points": 38,
+     "goalsFor": 29,
+     "goalsAgainst": 15,
      "goalDifference": 14
     },
     {
@@ -259,12 +259,12 @@
      "playedGames": 17,
      "form": null,
      "won": 4,
-     "draw": 7,
-     "lost": 6,
-     "points": 19,
+     "draw": 6,
+     "lost": 7,
+     "points": 18,
      "goalsFor": 17,
-     "goalsAgainst": 21,
-     "goalDifference": -4
+     "goalsAgainst": 23,
+     "goalDifference": -6
     },
     {
      "position": 14,
@@ -326,6 +326,25 @@
     {
      "position": 17,
      "team": {
+      "id": 66,
+      "name": "Manchester United FC",
+      "shortName": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png"
+     },
+     "playedGames": 17,
+     "form": null,
+     "won": 3,
+     "draw": 5,
+     "lost": 9,
+     "points": 14,
+     "goalsFor": 23,
+     "goalsAgainst": 35,
+     "goalDifference": -12
+    },
+    {
+     "position": 18,
+     "team": {
       "id": 63,
       "name": "Fulham FC",
       "shortName": "Fulham",
@@ -343,7 +362,26 @@
      "goalDifference": -12
     },
     {
-     "position": 18,
+     "position": 19,
+     "team": {
+      "id": 354,
+      "name": "Crystal Palace FC",
+      "shortName": "Crystal Palace",
+      "tla": "CRY",
+      "crest": "https://crests.football-data.org/354.png"
+     },
+     "playedGames": 17,
+     "form": null,
+     "won": 3,
+     "draw": 4,
+     "lost": 10,
+     "points": 13,
+     "goalsFor": 23,
+     "goalsAgainst": 39,
+     "goalDifference": -16
+    },
+    {
+     "position": 20,
      "team": {
       "id": 349,
       "name": "Ipswich Town FC",
@@ -360,44 +398,6 @@
      "goalsFor": 18,
      "goalsAgainst": 35,
      "goalDifference": -17
-    },
-    {
-     "position": 19,
-     "team": {
-      "id": 66,
-      "name": "Manchester United FC",
-      "shortName": "Man United",
-      "tla": "MUN",
-      "crest": "https://crests.football-data.org/66.png"
-     },
-     "playedGames": 17,
-     "form": null,
-     "won": 2,
-     "draw": 6,
-     "lost": 9,
-     "points": 12,
-     "goalsFor": 21,
-     "goalsAgainst": 35,
-     "goalDifference": -14
-    },
-    {
-     "position": 20,
-     "team": {
-      "id": 354,
-      "name": "Crystal Palace FC",
-      "shortName": "Crystal Palace",
-      "tla": "CRY",
-      "crest": "https://crests.football-data.org/354.png"
-     },
-     "playedGames": 16,
-     "form": null,
-     "won": 3,
-     "draw": 3,
-     "lost": 10,
-     "points": 12,
-     "goalsFor": 22,
-     "goalsAgainst": 38,
-     "goalDifference": -16
     }
    ]
   }
