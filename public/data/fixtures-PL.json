@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/PL.png"
  },
- "fetchedAt": "2026-12-29T04:45:34.902Z",
+ "fetchedAt": "2026-12-29T18:58:25.528Z",
  "matches": [
   {
    "area": {
@@ -791,7 +791,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11620,
+     "name": "Thomas Bramall",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -850,7 +857,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 23568,
+     "name": "Jarred Gillett",
+     "type": "REFEREE",
+     "nationality": "Australia"
+    }
+   ]
   },
   {
    "area": {
@@ -909,7 +923,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11443,
+     "name": "Chris Kavanagh",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
