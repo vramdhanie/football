@@ -40,10 +40,41 @@
     "venue": "Etihad Stadium",
     "lastUpdated": "2022-02-10T19:48:37Z"
    },
-   "playedMatches": 17,
+   "playedMatches": 18,
    "goals": 16,
    "assists": 1,
    "penalties": 1
+  },
+  {
+   "player": {
+    "id": 7839,
+    "name": "Dominic Calvert-Lewin",
+    "firstName": "Dominic",
+    "lastName": "Calvert-Lewin",
+    "dateOfBirth": "1997-03-16",
+    "nationality": "England",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-07-15T09:25:44Z"
+   },
+   "team": {
+    "id": 341,
+    "name": "Leeds United FC",
+    "shortName": "Leeds United",
+    "tla": "LEE",
+    "crest": "https://crests.football-data.org/341.png",
+    "address": "Elland Road Leeds LS11 0ES",
+    "website": "http://www.leedsunited.com",
+    "founded": 1904,
+    "clubColors": "White / Blue",
+    "venue": "Elland Road",
+    "lastUpdated": "2022-02-10T19:27:14Z"
+   },
+   "playedMatches": 18,
+   "goals": 10,
+   "assists": 2,
+   "penalties": 2
   },
   {
    "player": {
@@ -75,37 +106,6 @@
    "goals": 10,
    "assists": 1,
    "penalties": null
-  },
-  {
-   "player": {
-    "id": 7839,
-    "name": "Dominic Calvert-Lewin",
-    "firstName": "Dominic",
-    "lastName": "Calvert-Lewin",
-    "dateOfBirth": "1997-03-16",
-    "nationality": "England",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-07-15T09:25:44Z"
-   },
-   "team": {
-    "id": 341,
-    "name": "Leeds United FC",
-    "shortName": "Leeds United",
-    "tla": "LEE",
-    "crest": "https://crests.football-data.org/341.png",
-    "address": "Elland Road Leeds LS11 0ES",
-    "website": "http://www.leedsunited.com",
-    "founded": 1904,
-    "clubColors": "White / Blue",
-    "venue": "Elland Road",
-    "lastUpdated": "2022-02-10T19:27:14Z"
-   },
-   "playedMatches": 18,
-   "goals": 9,
-   "assists": 2,
-   "penalties": 1
   },
   {
    "player": {
@@ -257,7 +257,7 @@
     "venue": "Goodison Park",
     "lastUpdated": "2022-02-10T19:47:42Z"
    },
-   "playedMatches": 17,
+   "playedMatches": 18,
    "goals": 7,
    "assists": 2,
    "penalties": null
