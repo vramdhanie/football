@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/PL.png"
  },
- "fetchedAt": "2027-01-02T03:33:51.787Z",
+ "fetchedAt": "2027-01-02T17:29:40.278Z",
  "matches": [
   {
    "area": {
@@ -1417,11 +1417,11 @@
    },
    "id": 560730,
    "utcDate": "2027-01-02T12:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2027-01-02T00:20:29Z",
+   "lastUpdated": "2027-01-02T14:29:36Z",
    "homeTeam": {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
@@ -1437,21 +1437,28 @@
     "crest": "https://crests.football-data.org/66.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 2
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11520,
+     "name": "Paul Tierney",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1476,11 +1483,11 @@
    },
    "id": 560723,
    "utcDate": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2027-01-02T00:20:29Z",
+   "lastUpdated": "2027-01-02T17:04:16Z",
    "homeTeam": {
     "id": 402,
     "name": "Brentford FC",
@@ -1496,21 +1503,28 @@
     "crest": "https://crests.football-data.org/354.png"
    },
    "score": {
-    "winner": null,
+    "winner": "DRAW",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 4
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 2
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 81840,
+     "name": "Lewis Smith",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1535,11 +1549,11 @@
    },
    "id": 560725,
    "utcDate": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2027-01-02T00:20:29Z",
+   "lastUpdated": "2027-01-02T16:58:56Z",
    "homeTeam": {
     "id": 57,
     "name": "Arsenal FC",
@@ -1555,21 +1569,28 @@
     "crest": "https://crests.football-data.org/349.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 0
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11446,
+     "name": "Robert Jones",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1594,11 +1615,11 @@
    },
    "id": 560726,
    "utcDate": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2027-01-02T00:20:29Z",
+   "lastUpdated": "2027-01-02T17:00:00Z",
    "homeTeam": {
     "id": 71,
     "name": "Sunderland AFC",
@@ -1614,21 +1635,28 @@
     "crest": "https://crests.football-data.org/322.png"
    },
    "score": {
-    "winner": null,
+    "winner": "AWAY_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 213813,
+     "name": "Sam Barrott",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1653,11 +1681,11 @@
    },
    "id": 560727,
    "utcDate": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2027-01-02T01:32:00Z",
+   "lastUpdated": "2027-01-02T16:57:52Z",
    "homeTeam": {
     "id": 64,
     "name": "Liverpool FC",
@@ -1673,21 +1701,28 @@
     "crest": "https://crests.football-data.org/1076.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11378,
+     "name": "Tony Harrington",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {
@@ -1712,11 +1747,11 @@
    },
    "id": 560729,
    "utcDate": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
-   "lastUpdated": "2027-01-02T00:20:29Z",
+   "lastUpdated": "2027-01-02T17:01:04Z",
    "homeTeam": {
     "id": 351,
     "name": "Nottingham Forest FC",
@@ -1732,21 +1767,28 @@
     "crest": "https://crests.football-data.org/63.png"
    },
    "score": {
-    "winner": null,
+    "winner": "HOME_TEAM",
     "duration": "REGULAR",
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     },
     "halfTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 23568,
+     "name": "Jarred Gillett",
+     "type": "REFEREE",
+     "nationality": "Australia"
+    }
+   ]
   },
   {
    "area": {
@@ -1805,7 +1847,14 @@
    "odds": {
     "msg": "Activate Odds-Package in User-Panel to retrieve odds."
    },
-   "referees": []
+   "referees": [
+    {
+     "id": 11430,
+     "name": "Simon Hooper",
+     "type": "REFEREE",
+     "nationality": "England"
+    }
+   ]
   },
   {
    "area": {

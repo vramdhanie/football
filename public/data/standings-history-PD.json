@@ -6,7 +6,7 @@
   "type": "LEAGUE",
   "emblem": "https://crests.football-data.org/laliga.png"
  },
- "fetchedAt": "2027-01-02T03:34:13.802Z",
+ "fetchedAt": "2027-01-02T17:30:05.775Z",
  "latestMatchday": 23,
  "snapshots": [
   {
@@ -6238,6 +6238,24 @@
     {
      "position": 2,
      "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png"
+     },
+     "playedGames": 18,
+     "won": 13,
+     "draw": 2,
+     "lost": 3,
+     "points": 41,
+     "goalsFor": 40,
+     "goalsAgainst": 21,
+     "goalDifference": 19
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid",
@@ -6252,24 +6270,6 @@
      "goalsFor": 43,
      "goalsAgainst": 14,
      "goalDifference": 29
-    },
-    {
-     "position": 3,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png"
-     },
-     "playedGames": 17,
-     "won": 12,
-     "draw": 2,
-     "lost": 3,
-     "points": 38,
-     "goalsFor": 38,
-     "goalsAgainst": 20,
-     "goalDifference": 18
     },
     {
      "position": 4,
@@ -6406,14 +6406,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 6,
      "draw": 3,
-     "lost": 8,
+     "lost": 9,
      "points": 21,
-     "goalsFor": 21,
-     "goalsAgainst": 32,
-     "goalDifference": -11
+     "goalsFor": 22,
+     "goalsAgainst": 34,
+     "goalDifference": -12
     },
     {
      "position": 12,
@@ -6478,11 +6478,11 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 4,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
-     "points": 17,
+     "points": 18,
      "goalsFor": 15,
      "goalsAgainst": 25,
      "goalDifference": -10
@@ -6532,11 +6532,11 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "points": 13,
+     "points": 14,
      "goalsFor": 22,
      "goalsAgainst": 31,
      "goalDifference": -9
@@ -6603,6 +6603,24 @@
     {
      "position": 2,
      "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png"
+     },
+     "playedGames": 18,
+     "won": 13,
+     "draw": 2,
+     "lost": 3,
+     "points": 41,
+     "goalsFor": 40,
+     "goalsAgainst": 21,
+     "goalDifference": 19
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid",
@@ -6617,24 +6635,6 @@
      "goalsFor": 43,
      "goalsAgainst": 14,
      "goalDifference": 29
-    },
-    {
-     "position": 3,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png"
-     },
-     "playedGames": 17,
-     "won": 12,
-     "draw": 2,
-     "lost": 3,
-     "points": 38,
-     "goalsFor": 38,
-     "goalsAgainst": 20,
-     "goalDifference": 18
     },
     {
      "position": 4,
@@ -6771,14 +6771,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 6,
      "draw": 3,
-     "lost": 8,
+     "lost": 9,
      "points": 21,
-     "goalsFor": 21,
-     "goalsAgainst": 32,
-     "goalDifference": -11
+     "goalsFor": 22,
+     "goalsAgainst": 34,
+     "goalDifference": -12
     },
     {
      "position": 12,
@@ -6843,11 +6843,11 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 4,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
-     "points": 17,
+     "points": 18,
      "goalsFor": 15,
      "goalsAgainst": 25,
      "goalDifference": -10
@@ -6897,11 +6897,11 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "points": 13,
+     "points": 14,
      "goalsFor": 22,
      "goalsAgainst": 31,
      "goalDifference": -9
@@ -6968,6 +6968,24 @@
     {
      "position": 2,
      "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png"
+     },
+     "playedGames": 18,
+     "won": 13,
+     "draw": 2,
+     "lost": 3,
+     "points": 41,
+     "goalsFor": 40,
+     "goalsAgainst": 21,
+     "goalDifference": 19
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid",
@@ -6982,24 +7000,6 @@
      "goalsFor": 43,
      "goalsAgainst": 14,
      "goalDifference": 29
-    },
-    {
-     "position": 3,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png"
-     },
-     "playedGames": 17,
-     "won": 12,
-     "draw": 2,
-     "lost": 3,
-     "points": 38,
-     "goalsFor": 38,
-     "goalsAgainst": 20,
-     "goalDifference": 18
     },
     {
      "position": 4,
@@ -7136,14 +7136,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 6,
      "draw": 3,
-     "lost": 8,
+     "lost": 9,
      "points": 21,
-     "goalsFor": 21,
-     "goalsAgainst": 32,
-     "goalDifference": -11
+     "goalsFor": 22,
+     "goalsAgainst": 34,
+     "goalDifference": -12
     },
     {
      "position": 12,
@@ -7208,11 +7208,11 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 4,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
-     "points": 17,
+     "points": 18,
      "goalsFor": 15,
      "goalsAgainst": 25,
      "goalDifference": -10
@@ -7262,11 +7262,11 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "points": 13,
+     "points": 14,
      "goalsFor": 22,
      "goalsAgainst": 31,
      "goalDifference": -9
@@ -7333,6 +7333,24 @@
     {
      "position": 2,
      "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png"
+     },
+     "playedGames": 18,
+     "won": 13,
+     "draw": 2,
+     "lost": 3,
+     "points": 41,
+     "goalsFor": 40,
+     "goalsAgainst": 21,
+     "goalDifference": 19
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid",
@@ -7347,24 +7365,6 @@
      "goalsFor": 43,
      "goalsAgainst": 14,
      "goalDifference": 29
-    },
-    {
-     "position": 3,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png"
-     },
-     "playedGames": 17,
-     "won": 12,
-     "draw": 2,
-     "lost": 3,
-     "points": 38,
-     "goalsFor": 38,
-     "goalsAgainst": 20,
-     "goalDifference": 18
     },
     {
      "position": 4,
@@ -7501,14 +7501,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 6,
      "draw": 3,
-     "lost": 8,
+     "lost": 9,
      "points": 21,
-     "goalsFor": 21,
-     "goalsAgainst": 32,
-     "goalDifference": -11
+     "goalsFor": 22,
+     "goalsAgainst": 34,
+     "goalDifference": -12
     },
     {
      "position": 12,
@@ -7573,11 +7573,11 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 4,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
-     "points": 17,
+     "points": 18,
      "goalsFor": 15,
      "goalsAgainst": 25,
      "goalDifference": -10
@@ -7627,11 +7627,11 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "points": 13,
+     "points": 14,
      "goalsFor": 22,
      "goalsAgainst": 31,
      "goalDifference": -9
@@ -7698,6 +7698,24 @@
     {
      "position": 2,
      "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png"
+     },
+     "playedGames": 18,
+     "won": 13,
+     "draw": 2,
+     "lost": 3,
+     "points": 41,
+     "goalsFor": 40,
+     "goalsAgainst": 21,
+     "goalDifference": 19
+    },
+    {
+     "position": 3,
+     "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid",
@@ -7712,24 +7730,6 @@
      "goalsFor": 43,
      "goalsAgainst": 14,
      "goalDifference": 29
-    },
-    {
-     "position": 3,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png"
-     },
-     "playedGames": 17,
-     "won": 12,
-     "draw": 2,
-     "lost": 3,
-     "points": 38,
-     "goalsFor": 38,
-     "goalsAgainst": 20,
-     "goalDifference": 18
     },
     {
      "position": 4,
@@ -7866,14 +7866,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 6,
      "draw": 3,
-     "lost": 8,
+     "lost": 9,
      "points": 21,
-     "goalsFor": 21,
-     "goalsAgainst": 32,
-     "goalDifference": -11
+     "goalsFor": 22,
+     "goalsAgainst": 34,
+     "goalDifference": -12
     },
     {
      "position": 12,
@@ -7938,11 +7938,11 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 4,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
-     "points": 17,
+     "points": 18,
      "goalsFor": 15,
      "goalsAgainst": 25,
      "goalDifference": -10
@@ -7992,11 +7992,11 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "points": 13,
+     "points": 14,
      "goalsFor": 22,
      "goalsAgainst": 31,
      "goalDifference": -9
@@ -8087,14 +8087,14 @@
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png"
      },
-     "playedGames": 18,
-     "won": 12,
+     "playedGames": 19,
+     "won": 13,
      "draw": 2,
      "lost": 4,
-     "points": 38,
-     "goalsFor": 39,
-     "goalsAgainst": 22,
-     "goalDifference": 17
+     "points": 41,
+     "goalsFor": 41,
+     "goalsAgainst": 23,
+     "goalDifference": 18
     },
     {
      "position": 4,
@@ -8231,14 +8231,14 @@
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 6,
      "draw": 3,
-     "lost": 8,
+     "lost": 9,
      "points": 21,
-     "goalsFor": 21,
-     "goalsAgainst": 32,
-     "goalDifference": -11
+     "goalsFor": 22,
+     "goalsAgainst": 34,
+     "goalDifference": -12
     },
     {
      "position": 12,
@@ -8303,11 +8303,11 @@
       "tla": "VAL",
       "crest": "https://crests.football-data.org/95.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 4,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
-     "points": 17,
+     "points": 18,
      "goalsFor": 15,
      "goalsAgainst": 25,
      "goalDifference": -10
@@ -8357,11 +8357,11 @@
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png"
      },
-     "playedGames": 17,
+     "playedGames": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "points": 13,
+     "points": 14,
      "goalsFor": 22,
      "goalsAgainst": 31,
      "goalDifference": -9

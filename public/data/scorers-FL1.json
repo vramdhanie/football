@@ -71,7 +71,7 @@
     "venue": "Orange Vélodrome",
     "lastUpdated": "2022-02-19T08:35:12Z"
    },
-   "playedMatches": 14,
+   "playedMatches": 15,
    "goals": 11,
    "assists": 4,
    "penalties": 2
@@ -137,6 +137,37 @@
    "goals": 9,
    "assists": 2,
    "penalties": 2
+  },
+  {
+   "player": {
+    "id": 723,
+    "name": "Ludovic Ajorque",
+    "firstName": "Ludovic",
+    "lastName": "Ajorque",
+    "dateOfBirth": "1994-02-25",
+    "nationality": "France",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": 25,
+    "lastUpdated": "2026-07-27T19:57:39Z"
+   },
+   "team": {
+    "id": 512,
+    "name": "Stade Brestois 29",
+    "shortName": "Brest",
+    "tla": "BRE",
+    "crest": "https://crests.football-data.org/512.png",
+    "address": "Port de Plaisance, 470 bis rue Alain Colas Brest 29200",
+    "website": "http://www.stade-brestois.com",
+    "founded": 1903,
+    "clubColors": "White / Red",
+    "venue": "Stade Francis-Le Blé",
+    "lastUpdated": "2026-07-04T12:08:19Z"
+   },
+   "playedMatches": 15,
+   "goals": 7,
+   "assists": 2,
+   "penalties": 1
   },
   {
    "player": {
@@ -291,37 +322,6 @@
    "playedMatches": 12,
    "goals": 6,
    "assists": 1,
-   "penalties": 1
-  },
-  {
-   "player": {
-    "id": 723,
-    "name": "Ludovic Ajorque",
-    "firstName": "Ludovic",
-    "lastName": "Ajorque",
-    "dateOfBirth": "1994-02-25",
-    "nationality": "France",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": 25,
-    "lastUpdated": "2026-07-27T19:57:39Z"
-   },
-   "team": {
-    "id": 512,
-    "name": "Stade Brestois 29",
-    "shortName": "Brest",
-    "tla": "BRE",
-    "crest": "https://crests.football-data.org/512.png",
-    "address": "Port de Plaisance, 470 bis rue Alain Colas Brest 29200",
-    "website": "http://www.stade-brestois.com",
-    "founded": 1903,
-    "clubColors": "White / Red",
-    "venue": "Stade Francis-Le Blé",
-    "lastUpdated": "2026-07-04T12:08:19Z"
-   },
-   "playedMatches": 14,
-   "goals": 6,
-   "assists": 2,
    "penalties": 1
   }
  ]

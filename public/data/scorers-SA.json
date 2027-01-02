@@ -40,7 +40,7 @@
     "venue": "Stadio Olimpico",
     "lastUpdated": "2025-02-17T16:53:31Z"
    },
-   "playedMatches": 15,
+   "playedMatches": 16,
    "goals": 14,
    "assists": 3,
    "penalties": null
@@ -109,6 +109,68 @@
   },
   {
    "player": {
+    "id": 169216,
+    "name": "Antonio Raimondo",
+    "firstName": "Antonio",
+    "lastName": "Raimondo",
+    "dateOfBirth": "2004-03-18",
+    "nationality": "Italy",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-08-19T06:54:15Z"
+   },
+   "team": {
+    "id": 470,
+    "name": "Frosinone Calcio",
+    "shortName": "Frosinone",
+    "tla": "FRO",
+    "crest": "https://crests.football-data.org/470.png",
+    "address": "Via Marittima, 2 Frosinone 03100",
+    "website": "http://www.frosinonecalcio.com",
+    "founded": 1912,
+    "clubColors": "Yellow / Blue",
+    "venue": "Stadio Benito Stirpe",
+    "lastUpdated": "2022-03-20T17:51:41Z"
+   },
+   "playedMatches": 15,
+   "goals": 10,
+   "assists": null,
+   "penalties": 1
+  },
+  {
+   "player": {
+    "id": 157538,
+    "name": "Mateo Pellegrino",
+    "firstName": "Mateo",
+    "lastName": "Pellegrino",
+    "dateOfBirth": "2001-10-22",
+    "nationality": "Argentina",
+    "section": "Offence",
+    "position": null,
+    "shirtNumber": null,
+    "lastUpdated": "2026-08-19T06:54:16Z"
+   },
+   "team": {
+    "id": 99,
+    "name": "ACF Fiorentina",
+    "shortName": "Fiorentina",
+    "tla": "FIO",
+    "crest": "https://crests.football-data.org/99.png",
+    "address": "Viale Manfredo Fanti 4 Firenze 50137",
+    "website": "http://www.acffiorentina.it",
+    "founded": 1926,
+    "clubColors": "Purple / White",
+    "venue": "Stadio Artemio Franchi",
+    "lastUpdated": "2024-04-09T16:20:54Z"
+   },
+   "playedMatches": 17,
+   "goals": 10,
+   "assists": null,
+   "penalties": null
+  },
+  {
+   "player": {
     "id": 8685,
     "name": "Marcus Thuram-Ulien",
     "firstName": "Marcus",
@@ -171,37 +233,6 @@
   },
   {
    "player": {
-    "id": 169216,
-    "name": "Antonio Raimondo",
-    "firstName": "Antonio",
-    "lastName": "Raimondo",
-    "dateOfBirth": "2004-03-18",
-    "nationality": "Italy",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-08-19T06:54:15Z"
-   },
-   "team": {
-    "id": 470,
-    "name": "Frosinone Calcio",
-    "shortName": "Frosinone",
-    "tla": "FRO",
-    "crest": "https://crests.football-data.org/470.png",
-    "address": "Via Marittima, 2 Frosinone 03100",
-    "website": "http://www.frosinonecalcio.com",
-    "founded": 1912,
-    "clubColors": "Yellow / Blue",
-    "venue": "Stadio Benito Stirpe",
-    "lastUpdated": "2022-03-20T17:51:41Z"
-   },
-   "playedMatches": 14,
-   "goals": 9,
-   "assists": null,
-   "penalties": 1
-  },
-  {
-   "player": {
     "id": 43285,
     "name": "Anastasios Douvikas",
     "firstName": "Anastasios",
@@ -233,75 +264,44 @@
   },
   {
    "player": {
-    "id": 157538,
-    "name": "Mateo Pellegrino",
-    "firstName": "Mateo",
-    "lastName": "Pellegrino",
-    "dateOfBirth": "2001-10-22",
-    "nationality": "Argentina",
+    "id": 4119,
+    "name": "Che Adams",
+    "firstName": "Ché",
+    "lastName": "Adams",
+    "dateOfBirth": "1996-07-13",
+    "nationality": "Scotland",
     "section": "Offence",
     "position": null,
     "shirtNumber": null,
-    "lastUpdated": "2026-08-19T06:54:16Z"
+    "lastUpdated": "2026-06-01T11:16:32Z"
    },
    "team": {
-    "id": 99,
-    "name": "ACF Fiorentina",
-    "shortName": "Fiorentina",
-    "tla": "FIO",
-    "crest": "https://crests.football-data.org/99.png",
-    "address": "Viale Manfredo Fanti 4 Firenze 50137",
-    "website": "http://www.acffiorentina.it",
-    "founded": 1926,
-    "clubColors": "Purple / White",
-    "venue": "Stadio Artemio Franchi",
-    "lastUpdated": "2024-04-09T16:20:54Z"
+    "id": 586,
+    "name": "Torino FC",
+    "shortName": "Torino",
+    "tla": "TOR",
+    "crest": "https://crests.football-data.org/586.png",
+    "address": "Via Arcivescovado 1 Torino 10122",
+    "website": "http://www.torinofc.it",
+    "founded": 1894,
+    "clubColors": "Brown / White",
+    "venue": "Stadio Olimpico di Torino",
+    "lastUpdated": "2024-04-09T16:20:07Z"
    },
-   "playedMatches": 16,
+   "playedMatches": 15,
    "goals": 7,
    "assists": null,
    "penalties": null
   },
   {
    "player": {
-    "id": 3220,
-    "name": "Lautaro Martínez",
-    "firstName": "Lautaro",
-    "lastName": "Martínez",
-    "dateOfBirth": "1997-08-22",
-    "nationality": "Argentina",
-    "section": "Offence",
-    "position": null,
-    "shirtNumber": null,
-    "lastUpdated": "2026-06-01T11:16:29Z"
-   },
-   "team": {
-    "id": 108,
-    "name": "FC Internazionale Milano",
-    "shortName": "Inter",
-    "tla": "INT",
-    "crest": "https://crests.football-data.org/108.png",
-    "address": "Corso Vittorio Emanuele II 9 Milano 20122",
-    "website": "http://www.inter.it",
-    "founded": 1908,
-    "clubColors": "Blue / Black",
-    "venue": "Stadio Giuseppe Meazza",
-    "lastUpdated": "2021-11-24T14:55:58Z"
-   },
-   "playedMatches": 11,
-   "goals": 7,
-   "assists": 5,
-   "penalties": null
-  },
-  {
-   "player": {
-    "id": 171448,
-    "name": "Tijjani Noslin",
-    "firstName": "Tijjani",
-    "lastName": "Noslin",
-    "dateOfBirth": "1999-07-07",
-    "nationality": "Netherlands",
-    "section": "Offence",
+    "id": 2200,
+    "name": "Davide Frattesi",
+    "firstName": "Davide",
+    "lastName": "Frattesi",
+    "dateOfBirth": "1999-09-22",
+    "nationality": "Italy",
+    "section": "Midfield",
     "position": null,
     "shirtNumber": null,
     "lastUpdated": "2026-08-19T06:54:16Z"
@@ -319,9 +319,9 @@
     "venue": "Stadio Olimpico",
     "lastUpdated": "2024-04-09T16:20:32Z"
    },
-   "playedMatches": 16,
+   "playedMatches": 17,
    "goals": 7,
-   "assists": 5,
+   "assists": 1,
    "penalties": null
   }
  ]

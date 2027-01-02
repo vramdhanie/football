@@ -47,12 +47,12 @@
       "tla": "MAR",
       "crest": "https://crests.football-data.org/516.png"
      },
-     "playedGames": 14,
+     "playedGames": 15,
      "form": null,
      "won": 9,
-     "draw": 0,
+     "draw": 1,
      "lost": 5,
-     "points": 27,
+     "points": 28,
      "goalsFor": 29,
      "goalsAgainst": 18,
      "goalDifference": 11
@@ -136,6 +136,25 @@
     {
      "position": 7,
      "team": {
+      "id": 512,
+      "name": "Stade Brestois 29",
+      "shortName": "Brest",
+      "tla": "BRE",
+      "crest": "https://crests.football-data.org/512.png"
+     },
+     "playedGames": 15,
+     "form": null,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "points": 22,
+     "goalsFor": 23,
+     "goalsAgainst": 17,
+     "goalDifference": 6
+    },
+    {
+     "position": 8,
+     "team": {
       "id": 521,
       "name": "Lille OSC",
       "shortName": "Lille",
@@ -153,7 +172,7 @@
      "goalDifference": 3
     },
     {
-     "position": 8,
+     "position": 9,
      "team": {
       "id": 525,
       "name": "FC Lorient",
@@ -170,25 +189,6 @@
      "goalsFor": 14,
      "goalsAgainst": 11,
      "goalDifference": 3
-    },
-    {
-     "position": 9,
-     "team": {
-      "id": 512,
-      "name": "Stade Brestois 29",
-      "shortName": "Brest",
-      "tla": "BRE",
-      "crest": "https://crests.football-data.org/512.png"
-     },
-     "playedGames": 14,
-     "form": null,
-     "won": 6,
-     "draw": 3,
-     "lost": 5,
-     "points": 21,
-     "goalsFor": 23,
-     "goalsAgainst": 17,
-     "goalDifference": 6
     },
     {
      "position": 10,
